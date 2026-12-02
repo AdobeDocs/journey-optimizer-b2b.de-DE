@@ -1,6 +1,6 @@
 ---
 title: Interaktionsübersicht-Dashboard
-description: Überwachen Sie Echtzeit-Interaktionsmetriken für Konten, Einkaufsgruppen und Personen mit interaktiven Diagrammen und Trendanalysen in Journey Optimizer B2B Edition.
+description: Erfahren Sie, wie im Dashboard „Interaktionsübersicht“ Aktivitäten und Filter die interaktiven und nicht interaktiven Zahlen für Konten, Einkaufsgruppen und Personen bestimmen.
 feature: Dashboards, Engagement
 role: User
 exl-id: 46363ed8-755a-4368-b53c-0b3629b64934
@@ -30,50 +30,65 @@ topic_v2:
     internal-label: Insights
   - id: b5520579-b31f-4df7-9281-f0d9f91e2edc
     internal-label: Customer engagement
-source-git-commit: 21fbce544faf291ad01a3301a9981add95442097
+source-git-commit: 0bc88b797fe052d0e103d556c3dbacf1c651f558
 workflow-type: tm+mt
-source-wordcount: '561'
-ht-degree: 6%
+source-wordcount: '693'
+ht-degree: 5%
 ---
 # Interaktionsübersicht-Dashboard
 
-Dieses Dashboard bietet eine umfassende Ansicht der Interaktion und zeigt Echtzeitmetriken der Konto- und individuellen Interaktionen durch Momentaufnahme-Ringdiagramme und Trendaufnahmen im Zeitverlauf auf. Dies hilft Ihnen, Ihre Interaktionsbemühungen effektiv zu überwachen und zu strategisieren.
+Verwenden Sie das Dashboard für die Interaktionsübersicht in [!DNL Adobe Journey Optimizer B2B Edition], um die Interaktion über Konten, Einkaufsgruppen und Personen hinweg zu überwachen. Ringdiagramme fassen den Interaktionsstatus zusammen, und Liniendiagramme zeigen Veränderungen im Zeitverlauf.
 
-Um auf das _Interaktions-Dashboard_ zuzugreifen, wählen Sie **[!UICONTROL linken Navigationsbereich das]** Dashboard“ aus. Wählen Sie dann oben **[!UICONTROL der Seite]** Registerkarte „Interaktion“ aus.
+Um auf das _Interaktions-Dashboard_ zuzugreifen, wählen Sie das **[!UICONTROL Dashboard]**-Element in der linken Navigationsleiste aus. Wählen Sie dann die Registerkarte **[!UICONTROL Interaktion]** oben auf der Seite aus.
 
 <!-- To generate a shareable PDF of your current view, click **[!UICONTROL Export]** at the top-right corner of the page. To engage with the data, use the action menu in the top-right corner. -->
 
 ![Interaktions-Dashboard](./assets/engagement-dashboard.png){width="800" zoomable="yes"}
 
-## Interaktion nach Konten/Einkaufsgruppe/Personen
+## Dashboard-Populationsregeln {#dashboard-population}
 
-Die Kreisdiagramme unterteilen Konten, Einkaufsgruppen oder Personen in engagierte und nicht engagierte Kategorien. Die zentrale Abbildung zeigt die Gesamtanzahl innerhalb jeder Kategorie an und bietet so einen Überblick über die gesamte Interaktion.
+Das Dashboard zählt verschiedene Konten, Einkaufsgruppen und Personen mit Aktivitäten, die mit dem ausgewählten Datumsbereich und den ausgewählten Attributfiltern übereinstimmen. Zählungen schließen gelöschte Datensätze aus und erfordern die entsprechenden aktiven Beziehungen.
+
+Die übereinstimmenden Datensätze werden wie folgt klassifiziert:
+
+* **[!UICONTROL Interagiert]**: Datensätze mit mindestens einer qualifizierten eingehenden Interaktionsaktivität im ausgewählten Berichtszeitraum.
+* **[!UICONTROL Nicht interagiert]**: Datensätze mit übereinstimmender Aktivität, aber ohne qualifizierte eingehende Interaktionsaktivität in diesem Zeitraum.
+
+Die Anzahl [!UICONTROL Nicht aktiviert] umfasst nicht alle inaktiven Datensätze in Ihrer Datenbank. Ein Datensatz muss über Aktivitäten verfügen, die mit dem ausgewählten Datumsbereich übereinstimmen, und Filter müssen in jeder Kategorie angezeigt werden.
+
+Diese Klassifizierungen sind von den [Interaktionsbewertungen](../buying-groups/engagement-scores.md) getrennt, die gewichtete Aktivitäten und Rollen zur Berechnung numerischer Bewertungen verwenden. Das Dashboard verwendet während des Berichtszeitraums eine qualifizierte Aktivität, keine numerische Score-Schwelle.
+
+Im Gegensatz zum [Dashboard für Web-Interaktionen](./web-engagement-dashboard.md), das Seitenansichten zählt, zählt dieses Dashboard verschiedene Datensätze mit übereinstimmender Aktivität. Die beiden Dashboards messen verschiedene Aspekte der Interaktion, sodass ihre Gesamtwerte nicht direkt vergleichbar sind.
+
+## Interaktion nach Konten/Einkaufsgruppe/Personen {#engagement-accounts-buying-groups-people}
+
+In den Kreisdiagrammen werden übereinstimmende Konten, Einkaufsgruppen oder Personen in [!UICONTROL Interaktiv] und [!UICONTROL Nicht interagiert] Kategorien unterteilt. Die zentrale Abbildung zeigt die Gesamtzahl der übereinstimmenden Datensätze für dieses Diagramm an.
 
 ![Interaktion nach Konten und Personen](assets/engagement-accounts.png){width="500"}
 
-## Konten/Einkaufsgruppen/im Zeitverlauf engagierte Personen
+## Konten/Einkaufsgruppen/im Zeitverlauf engagierte Personen {#engagement-over-time}
 
-Diese Liniendiagramme zeigen die Interaktionsstufen von Konten oder Personen im Zeitverlauf an. Mit unterschiedlichen Linien für „Interagiert“ und „Nicht interagiert“, die neben einer horizontalen Achse mit Zeitstempel visualisiert werden, können Sie Trends und Muster identifizieren. Sie können den Mauszeiger über eine Zeile bewegen, um präzise Metriken für ein bestimmtes Datum anzuzeigen.
+Diese Liniendiagramme zeigen die Anzahl der übereinstimmenden Konten, Einkaufsgruppen oder Personen im Zeitverlauf an. Separate Zeilen zeigen [!UICONTROL Interagierte] und [!UICONTROL Nicht interagierende] Datensätze. Bewegen Sie den Mauszeiger über eine Zeile, um die Anzahl für ein bestimmtes Datum anzuzeigen.
 
-![Interaktion von Kunden und Personen im Zeitverlauf](assets/engagement-accounts-over-time.png){width="500"}
+![Interaktion von Konten und Personen im Zeitverlauf](assets/engagement-accounts-over-time.png){width="500"}
 
-## Filtern der Daten
+## Filtern der Daten {#filter-data}
 
 Sie können die angezeigten Daten nach Datumsbereich und Attributen filtern.
 
-### Filter für Datumsbereich
+### Filter für Datumsbereich {#date-range-filter}
 
-Verwenden Sie den _[!UICONTROL Datumsbereichsfilter]_ oben rechts, um die Daten nach dem Datumsbereich zu filtern.
+Verwenden Sie den Filter _[!UICONTROL Datumsbereich]_ oben rechts, um die Daten nach dem Datumsbereich zu filtern.
 
-![Filtern der angezeigten Daten nach Datumsbereich](./assets/engagement-date-filter.png){width="380"}
+![Die angezeigten Daten nach Datumsbereich filtern](./assets/engagement-date-filter.png){width="380"}
 
-Klicken Sie für **[!UICONTROL Bereich]** Benutzerdefiniert) auf das Symbol _Kalender_ ( ![Kalendersymbol](../assets/do-not-localize/icon-calendar.svg) ), um ein Start- und Enddatum anzugeben. Das Enddatum wird standardmäßig auf den aktuellen Tag festgelegt.
+Klicken Sie für den Bereich **[!UICONTROL Benutzerdefiniert]** auf das Symbol _Kalender_ (![Kalendersymbol](../assets/do-not-localize/icon-calendar.svg) ), um ein Start- und Enddatum anzugeben. Das Enddatum wird standardmäßig auf den aktuellen Tag festgelegt.
 
-![Filtern der angezeigten Daten nach Attributen](./assets/engagement-date-filter-custom.png){width="380"}
+![Die angezeigten Daten nach Attributen filtern](./assets/engagement-date-filter-custom.png){width="380"}
 
-### Attributfilter
+### Attributfilter {#attribute-filter}
 
-Klicken Sie oben links auf _Filter_-Symbol ![Filtersymbol](../assets/do-not-localize/icon-filter.svg) ), um die angezeigten Daten mithilfe eines der folgenden Attribute zu filtern:
+Klicken Sie oben links auf das Symbol _Filter_ ( ![Filtersymbol](../assets/do-not-localize/icon-filter.svg) ), um die angezeigten Daten mit einem der folgenden Attribute zu filtern:
 
 * Lösungsinteresse
 * Interaktionstyp
@@ -81,33 +96,33 @@ Klicken Sie oben links auf _Filter_-Symbol ![Filtersymbol](../assets/do-not-loca
 * Branche
 * Rolle des Käufergruppenmitglieds
 
-![Filtern der angezeigten Daten nach Attributen](./assets/engagement-dashboard-filters.png){width="500"}
+![Die angezeigten Daten nach Attributen filtern](./assets/engagement-dashboard-filters.png){width="500"}
 
-Wählen Sie für jedes Attribut, das Sie zum Filtern der Daten verwenden möchten, so viele Werte aus und klicken Sie auf **[!UICONTROL Anwenden]**.
+Select gibt für jedes Attribut so viele Werte an, wie Sie zum Filtern der Daten verwenden möchten, und klickt auf **[!UICONTROL Anwenden]**.
 
-## Interagieren mit den Daten
+## Interagieren mit den Daten {#engage-with-data}
 
-Um mit den Daten zu interagieren, verwenden Sie das Menü **…** oben rechts in jedem Diagramm.
+Um mit den Daten zu interagieren, verwenden Sie das Menü _Mehr_ ( **…** ) oben rechts in jedem Diagramm.
 
-![Interaktions-Dashboard-Daten - Aktionsmenü](assets/engagement-action-menu.png){width="300"}
+![Daten des Interaktions-Dashboards - Aktionsmenü](assets/engagement-action-menu.png){width="300"}
 
-### Drill-Through
+### Drill-Through {#drill-through}
 
-Wählen Sie für ein Kreisdiagramm **[!UICONTROL Drill-Through]**, um eine detaillierte Analyse der Daten zu einzelnen Gruppeninteraktionen durchzuführen.
+Wählen Sie für ein Kreisdiagramm **[!UICONTROL Drill-Through]** für eine detaillierte Analyse der Daten zu einzelnen Gruppeninteraktionen.
 
-Die globalen Filter (Datenbereich und Attribute) werden auf das Dashboard angewendet und übernommen. Klicken Sie oben links auf _Filter_ ( ![Filtersymbol](../assets/do-not-localize/icon-filter.svg) ), um [die Attributfilter zu ändern](#filter-the-data) für die Drill-Through-Ansicht. Verwenden Sie die Datumsbereichsauswahl oben rechts, um [&#x200B; Drill-Through](#date-range-filter)Ansicht den Datumsbereich zu ändern.
+Die auf das Dashboard angewendeten globalen Filter (Datumsbereich und Attribute) werden übernommen. Klicken Sie oben links auf das Symbol _Filter_ ( ![Filtersymbol](../assets/do-not-localize/icon-filter.svg) ), um die Attributfilter[&#128279;](#filter-data) für die Drill-Through-Ansicht zu ändern. [Verwenden Sie die Datumsbereichsauswahl oben rechts, um den Datumsbereich](#date-range-filter) für die Drill-Through-Ansicht zu ändern.
 
-![Drillthrough zum Zugriff auf Diagrammdaten](./assets/engagement-buying-groups-drill-through.png){width="700" zoomable="yes"}
+![Drill-Through für den Zugriff auf Diagrammdaten](./assets/engagement-buying-groups-drill-through.png){width="700" zoomable="yes"}
 
 | Interaktion nach Konten | Interaktion nach Käufergruppen | Interaktion nach Personen |
 | ---------------------- | --------------------------- | -------------------- |
 | <li>Kontoname <li>Status <li>Interaktive Personen (Zahl)<li>Interaktionsaktivitäten (Zahl) <li>Letzte Interaktion (Datum) | <li>Käufergruppe <li>Konto <li>Lösungsinteresse <li>Status <li>Interaktionsaktivitäten (Zahl) | <li>Name <li>Status <li>E-Mail (Adresse) <li>Interaktionsaktivitäten (Zahl) <li>Letzte Interaktion (Datum) |
 
-Sie können oben rechts auf das Menüsymbol **…** klicken und **[!UICONTROL Weitere anzeigen]** wählen, um [erweiterte Daten und Erkenntnisse anzuzeigen](#view-more).
+Sie können oben rechts auf das Menüsymbol _Mehr_ ( **..** ) klicken und **[!UICONTROL Mehr anzeigen]** wählen, um [erweiterte Daten und Einblicke anzuzeigen](#view-more).
 
-### Mehr anzeigen
+### Mehr anzeigen {#view-more}
 
-Wählen Sie **[!UICONTROL Mehr anzeigen]**, um erweiterte Daten und Einblicke zu erhalten.
+Wählen Sie **[!UICONTROL Mehr anzeigen]** für erweiterte Daten und Einblicke.
 
 ![Interaktion nach Konten und Personen](./assets/engagement-buying-groups-time-view-more.png){width="700" zoomable="yes"}
 
@@ -117,4 +132,4 @@ Abhängig vom Diagramm gibt es erweiterte Daten für Folgendes:
 | ----------------------------------------------- | -------------------------------------------------- |
 | <li>Eingebunden <li>Nicht eingestellt | <li>Datum <li>Konten / Einkaufsgruppen / Personen (Zahl) <li>Eingebunden/Nicht eingebunden |
 
-Um die erweiterten Daten zu kopieren, klicken Sie **[!UICONTROL oben]** auf „CSV herunterladen“.
+Um die erweiterten Daten zu kopieren, klicken Sie oben rechts auf **[!UICONTROL CSV herunterladen]**.
