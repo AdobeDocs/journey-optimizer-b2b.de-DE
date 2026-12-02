@@ -110,7 +110,7 @@ Um mit den Daten zu interagieren, verwenden Sie das Menü _Mehr_ ( **…** ) obe
 
 Wählen Sie für ein Kreisdiagramm **[!UICONTROL Drill-Through]** für eine detaillierte Analyse der Daten zu einzelnen Gruppeninteraktionen.
 
-Die auf das Dashboard angewendeten globalen Filter (Datumsbereich und Attribute) werden übernommen. Klicken Sie oben links auf das Symbol _Filter_ ( ![Filtersymbol](../assets/do-not-localize/icon-filter.svg) ), um die Attributfilter](#filter-data) für die Drill-Through-Ansicht zu ändern. [Verwenden Sie die Datumsbereichsauswahl oben rechts, um den Datumsbereich](#date-range-filter) für die Drill-Through-Ansicht zu ändern.[
+Die auf das Dashboard angewendeten globalen Filter (Datumsbereich und Attribute) werden übernommen. Klicken Sie oben links auf das Symbol _Filter_ ( ![Filtersymbol](../assets/do-not-localize/icon-filter.svg) ), um die Attributfilter[&#128279;](#filter-data) für die Drill-Through-Ansicht zu ändern. [Verwenden Sie die Datumsbereichsauswahl oben rechts, um den Datumsbereich](#date-range-filter) für die Drill-Through-Ansicht zu ändern.
 
 ![Drill-Through für den Zugriff auf Diagrammdaten](./assets/engagement-buying-groups-drill-through.png){width="700" zoomable="yes"}
 
