@@ -31,30 +31,38 @@ topic_v2:
     internal-label: Insights
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 21fbce544faf291ad01a3301a9981add95442097
+source-git-commit: 33d5362f38ad8230c124c787ec99f70ce63447c4
 workflow-type: tm+mt
-source-wordcount: '526'
-ht-degree: 15%
+source-wordcount: '605'
+ht-degree: 10%
 ---
 # Web-Interaktions-Dashboard
 
-Das Dashboard für Web-Interaktionen bietet Einblicke in die Interaktion von Web-Besucherinnen und -Besuchern mit wichtigen Inhalten. Es segmentiert Daten in verschiedene Kontobranchen und Regionen, damit Sie Interaktionstrends besser verstehen können. Verwenden Sie dieses Dashboard, um strategische Entscheidungen zu unterstützen, indem Sie Web-Verhaltensmuster aufdecken, die die Inhaltsstrategie und das Account-Targeting beeinflussen.
+Verwenden Sie das Dashboard für Web-Interaktionen in [!DNL Adobe Journey Optimizer B2B Edition], um zu verstehen, wie Besucher mit Ihren Web-Seiten interagieren. Überprüfen Sie Seitenansichten, den Anteil der Ansichten bekannter und unbekannter Besucher und die Aktivität nach Kontoregion und Branche.
 
-Um auf das Dashboard _Web-Interaktion_ zuzugreifen, wählen Sie das **[!UICONTROL Dashboard]** in der linken Navigationsleiste aus. Wählen Sie dann oben **[!UICONTROL der Seite]** Registerkarte „Web-Interaktion“ aus.
+Um auf das Dashboard _Web-Interaktion_ zuzugreifen, wählen Sie das Element **[!UICONTROL Dashboard]** in der linken Navigationsleiste aus. Wählen Sie dann die Registerkarte **[!UICONTROL Web-Interaktion]** oben auf der Seite aus.
 
 ![Web-Interaktions-Dashboard](./assets/web-engagement-dashboard.png){width="700" zoomable="yes"}
 
-## Filtern der Daten
+## Dashboard-Population {#dashboard-population}
 
-Klicken Sie oben links auf _Filter_-Symbol ![Filtersymbol](../assets/do-not-localize/icon-filter.svg) ), um die angezeigten Daten mithilfe eines der folgenden Attribute zu filtern:
+Das Dashboard zählt Seitenansichten, einschließlich Wiederholungsansichten desselben Besuchers. Seitenansichten insgesamt sind die Aktivitätszahlen, nicht die Anzahl der Unique Visitors. Die Prozentsätze bekannter und unbekannter Besucher geben den Anteil jeder Gruppe an den Seitenansichten an.
+
+Für die Kontoregion und die Branchendiagramme ist eine aktive Kontoverknüpfung erforderlich. Sie enthalten möglicherweise nicht alle Ansichten, die in [Top-Seitenansichten](#top-page-views) angezeigt werden.
+
+Im Gegensatz zum Dashboard [Interaktionsübersicht](./engagement-dashboard.md), das verschiedene Konten, Einkaufsgruppen und Personen mit übereinstimmender Aktivität zählt, misst dieses Dashboard das Volumen der Web-Aktivität. Die beiden Dashboards messen verschiedene Aspekte der Interaktion, sodass ihre Gesamtwerte nicht direkt vergleichbar sind.
+
+## Filtern der Daten {#filter-data}
+
+Klicken Sie oben links auf das Symbol _Filter_ ( ![Filtersymbol](../assets/do-not-localize/icon-filter.svg) ), um die angezeigten Daten mit einem der folgenden Attribute zu filtern:
 
 * **[!UICONTROL Kontoregion]** - Filtert die Daten nach einer oder mehreren ausgewählten geografischen Regionen, die mit Konten verknüpft sind.
 * **[!UICONTROL Kontenindustrie]** - Filtert die Daten nach einer oder mehreren ausgewählten Branchenklassifizierungen, die mit Konten verknüpft sind.
 * **[!UICONTROL Datumsbereich]** - Filtert die Daten nach dem ausgewählten Datumsbereich. Der Standardbereich ist das aktuelle Datum.
 
-![Filtern der angezeigten Daten nach Attributen](./assets/web-engagement-dashboard-filters-dialog.png){width="500"}
+![Die angezeigten Daten nach Attributen filtern](./assets/web-engagement-dashboard-filters-dialog.png){width="500"}
 
-Wählen Sie für jedes Attribut, das Sie zum Filtern der Daten verwenden möchten, so viele Werte aus und klicken Sie auf **[!UICONTROL Anwenden]**.
+Select gibt für jedes Attribut so viele Werte an, wie Sie zum Filtern der Daten verwenden möchten, und klickt auf **[!UICONTROL Anwenden]**.
 
 ## [!UICONTROL Top-Seitenansichten] {#top-page-views}
 
@@ -63,25 +71,25 @@ Wählen Sie für jedes Attribut, das Sie zum Filtern der Daten verwenden möchte
 >title="Top-Seitenansichten"
 >abstract="Die am häufigsten aufgerufenen Seiten auf Ihrer Website. Diese helfen Ihnen dabei, zu identifizieren, welcher Content den meisten Traffic generiert.&#x200B;"
 
-Diese Tabelle zeigt die 10 am häufigsten angezeigten Web-Seiten, anhand derer Sie ermitteln können, welche Inhalte bei Besuchern am meisten Anklang finden. Die Daten umfassen:
+Diese Tabelle zeigt die 10 am häufigsten angezeigten Web-Seiten an, damit Sie ermitteln können, welche Inhalte bei Besuchern am beliebtesten sind. Die Daten umfassen:
 
 | Spalte | Beschreibung |
 | ------ | ----------- |
 | Seitenname | Der Name oder Titel der Web-Seite. |
-| Anzeigen gesamt | Die Gesamtzahl der Besuche der Seite. |
+| Anzeigen gesamt | Die Gesamtzahl der Besuche der Seite, einschließlich der Wiederholungsansichten desselben Besuchers. |
 | Bekannte Besucher (%) | Der Prozentsatz der Seitenansichten, die bekannten (identifizierten) Besuchern zugeordnet werden. |
 | Unbekannte Besucher (%) | Der Prozentsatz der Seitenansichten, die unbekannten (anonymen) Besuchern zugeordnet werden. |
 
-![Tabelle mit den Top-Seitenansichten](./assets/web-engagement-dashboard-top-page-views.png){width="650" zoomable="yes"}
+![Tabelle der Top-Seitenansichten](./assets/web-engagement-dashboard-top-page-views.png){width="650" zoomable="yes"}
 
 ## [!UICONTROL Seitenansichten nach Kontoregion] {#page-views-by-region}
 
 >[!CONTEXTUALHELP]
 >id="ajo-b2b_web_engagement_page_views_by_region"
 >title="Seitenansichten nach Kontoregion"
->abstract="Verteilung der Web-Besuchenden, segmentiert nach der geografischen Region der zugehörigen Konten."
+>abstract="Anzahl der Seitenansichten nach geografischer Region der aktiv verknüpften Konten."
 
-Diese Visualisierung zeigt die Besucherzahlen segmentiert nach der Kontoregion an. Es zeigt, wie sich der Web-Traffic in verschiedenen geografischen Regionen unterscheidet, sodass Sie Inhalte und Kampagnen an regionale Zielgruppen anpassen können. Bewegen Sie den Mauszeiger über einen Balken im Diagramm, um die Details anzuzeigen, darunter:
+Diese Visualisierung zeigt die Anzahl der Seitenansichten nach Kontoregion für Ansichten mit einer aktiven Kontoverknüpfung an. Verwenden Sie sie, um die Web-Aktivität über Regionen hinweg zu vergleichen. Bewegen Sie den Mauszeiger über einen Balken im Diagramm, um die folgenden Details anzuzeigen:
 
 * Name der Kontoregion
 * Anzahl der Seitenansichten
@@ -93,21 +101,21 @@ Diese Visualisierung zeigt die Besucherzahlen segmentiert nach der Kontoregion a
 >[!CONTEXTUALHELP]
 >id="ajo-b2b_web_engagement_page_views_by_industry"
 >title="Seitenansichten nach Kontobranche"
->abstract="Verteilung der Web-Besuchenden, segmentiert nach der Branchenklassifizierung der zugehörigen Konten."
+>abstract="Die Anzahl der Seitenansichten nach der Branchenklassifizierung der aktiv verknüpften Konten."
 
-Diese Visualisierung zeigt die Besucherzahlen segmentiert nach der Kontoindustrie an. Verwenden Sie dieses Diagramm, um zu verstehen, wie der Web-Traffic in verschiedenen Branchen variiert, sodass Sie branchenspezifische Inhaltsstrategien entwickeln können. Bewegen Sie den Mauszeiger über einen Balken im Diagramm, um die Details anzuzeigen, darunter:
+Diese Visualisierung zeigt die Anzahl der Seitenansichten nach Kontoindustrie für Ansichten mit einer aktiven Kontoverknüpfung an. Verwenden Sie sie, um Web-Aktivitäten branchenübergreifend zu vergleichen. Bewegen Sie den Mauszeiger über einen Balken im Diagramm, um die folgenden Details anzuzeigen:
 
 * Name der Kontoindustrie
 * Anzahl der Seitenansichten
 
 ![Seitenansichten nach Kontobranche](./assets/web-engagement-dashboard-page-views-by-account-industry.png){width="500" zoomable="yes"}
 
-## Interagieren mit den Daten
+## Interagieren mit den Daten {#engage-with-data}
 
-Um mit den Daten zu interagieren, verwenden Sie _Mehr_ (**…**) oben rechts in jedem Diagramm und wählen Sie &quot;**[!UICONTROL anzeigen“,]** erweiterte Daten und Einblicke anzuzeigen.
+Verwenden Sie _Mehr_ (**…**), um mit den Daten zu interagieren oben rechts in jedem Diagramm und wählen Sie **[!UICONTROL Mehr anzeigen]**, um erweiterte Daten und Einblicke anzuzeigen.
 
 Das angezeigte Popup enthält ein Diagramm und eine Tabelle, die die Aufschlüsselung der Daten anzeigt.
 
-Um die Daten herunterzuladen, klicken **[!UICONTROL oben rechts in]** Datentabelle auf „CSV herunterladen“.
+Um die Daten herunterzuladen, klicken Sie oben rechts in der Datentabelle auf **[!UICONTROL CSV herunterladen]**.
 
-![Top-Seitenaufrufe-Tabelle Mehr anzeigen Popup - Klicken Sie auf CSV herunterladen](./assets/web-engagement-dashboard-top-page-views-view-more.png){width="700" zoomable="yes"}
+![Tabelle der Top-Seitenansichten Popup „Mehr anzeigen“ - Klicken Sie auf „CSV herunterladen“](./assets/web-engagement-dashboard-top-page-views-view-more.png){width="700" zoomable="yes"}
