@@ -1,10 +1,10 @@
 ---
 user-guide-title: Dokumentation zu Journey Optimizer B2B Edition
 user-guide-description: Erfahren Sie mehr über Adobe Journey Optimizer B2B Edition und darüber, wie Sie sie zum Orchestrieren von Konto- und Käufergruppen-Journeys mithilfe der integrierten generativen KI und branchenführender Automatisierung verwenden können.
-source-git-commit: 81b4844bc7b333baaa2218639a542fefd512102f
+source-git-commit: d6d06ea60fad744b200e8c6ab19c16efe8a23d24
 workflow-type: tm+mt
-source-wordcount: '473'
-ht-degree: 78%
+source-wordcount: '480'
+ht-degree: 77%
 ---
 
 # Benutzerhandbuch für Journey Optimizer B2B Edition {#user}
@@ -63,6 +63,9 @@ ht-degree: 78%
     + [Externe Knoten](./journeys/external-nodes.md)
   + [Journey-Details](./journeys/journey-details.md)
 + Journey-Inhalt {#journey-content}
+  + Marketing-Kanalverwaltung {#channel-marketing}
+    + [Einverständnisübersicht](./content/channels-consent-preferences.md)
+    + [Ausrichtung des E-Mail-Opt-outs](./content/opt-out-alignment.md)
   + [SMS-Kanal](./content/sms-authoring.md)
   + [WhatsApp-Kanal](./content/whatsapp-authoring.md)
   + E-Mail-Kanal {#email-channel}
@@ -80,7 +83,6 @@ ht-degree: 78%
     + [Web-Erlebnisdesign](./content/web-experience-design.md)
     + [Single Page Applications](./content/web-single-page-applications.md)
   + [Benutzerdefinierte Personalisierungs-Token](./content/personalization-my-tokens.md)
-  + [Voreinstellungen für das Einverständnis](./content/channels-consent-preferences.md)
 + Zielgruppen {#audiences}
   + [Experience Platform-Zielgruppen](./audiences/account-audience-overview.md)
   + [Externe Zielgruppen ansprechen](./audiences/target-external-audience.md)
@@ -178,7 +180,7 @@ ht-degree: 78%
     + [Absichtsdaten](./admin/intent-data.md)
     + [Gewichtung der Interaktionsbewertung](./admin/engagement-score-weighting.md)
     + [Externe Politikbereiche](./admin/configure-external-actions.md)
-    + {hide-from-toc}[Konfigurieren von Datenströmen für die Ereignissammlung](./data/aep-event-collection.md)
+    + {hide-from-toc}[Datenströme für die Ereignissammlung konfigurieren](./data/aep-event-collection.md)
   + Kanäle {#channels}
     + [E-Mail-Konfigurationen](./admin/configure-channels-emails.md)
     + [SMS-Konfigurationen](./admin/configure-channels-sms.md)
