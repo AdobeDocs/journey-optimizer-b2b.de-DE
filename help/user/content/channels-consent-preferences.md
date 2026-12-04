@@ -35,16 +35,23 @@ level_v2:
 topic_v2:
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: 21fbce544faf291ad01a3301a9981add95442097
+source-git-commit: d6d06ea60fad744b200e8c6ab19c16efe8a23d24
 workflow-type: tm+mt
-source-wordcount: '415'
+source-wordcount: '429'
 ht-degree: 2%
 ---
 # Einverständnis mit Kanal-Messaging
 
-Adobe Journey Optimizer B2B Edition liest die in den XDM-Profilen von Adobe Experience Platform gespeicherten Einverständnisvoreinstellungen pro Person und erzwingt diese zum Zeitpunkt des Nachrichtenversands als Teil der [&#x200B; der App](../admin/governance.md). Personen, die sich gegen einen Kanal entschieden haben, werden vom Versand ausgeschlossen, bevor Inhalte vom Kanal oder nachgelagerten Messaging-Anbieter gesendet werden.
+Adobe Journey Optimizer B2B Edition liest die in den XDM-Profilen von Adobe Experience Platform gespeicherten Einverständnisvoreinstellungen pro Person und erzwingt diese zum Zeitpunkt des Nachrichtenversands im Rahmen der [Governance-Kontrollen der App](../admin/governance.md). Personen, die sich gegen einen Kanal entschieden haben, werden vom Versand ausgeschlossen, bevor Inhalte vom Kanal oder nachgelagerten Messaging-Anbieter gesendet werden.
 
 In den folgenden Abschnitten wird beschrieben, wie Journey Optimizer B2B Edition das Einverständnis zum Zeitpunkt des Nachrichtenversands für jeden unterstützten Kanal bewertet.
+
+>[!NOTE]
+>
+>Journey Optimizer B2B Edition unterstützt derzeit nicht die folgenden einverständnisbezogenen Funktionen:
+>
+>* AEP-Einverständnisrichtlinien
+>* Bevorzugte Marketing-Attribute (`consents.marketing.preferred`)
 
 ## E-Mail {#email}
 
@@ -58,8 +65,9 @@ Beachten Sie Folgendes für die E-Mail-Zustimmung:
 
 * Personen, die sich global von E-Mails abgemeldet haben, können E-Mails erhalten, die als betriebsbereit markiert sind.
 * Voreinstellungen auf Abonnementebene werden nicht unterstützt.
+* Wenn Sie auch eine Marketo Engage-Produktionsinstanz verwenden, finden Sie weitere Informationen unter [Ausrichten von E-Mail-Opt-outs an Marketo Engage](./opt-out-alignment.md).
 
-Informationen zur Abmeldeaktivität für gesendete E-Mails finden Sie im [E-Mail-Leistungsbericht](../dashboards/email-performance-dashboard.md).
+Informationen zur Überprüfung der Abmeldeaktivität für gesendete E-Mails finden Sie im [E-Mail-Leistungsbericht](../dashboards/email-performance-dashboard.md).
 
 ## SMS {#sms}
 
@@ -80,7 +88,7 @@ Beachten Sie Folgendes für das SMS-Einverständnis:
 
 ## WhatsApp {#whatsapp}
 
-Journey Optimizer B2B Edition wertet die folgenden XDM-Attribute für das WhatsApp-Einverständnis aus, wenn Nachrichten über einen konfigurierten [WhatsApp-Kanal“ gesendet &#x200B;](../admin/configure-channels-whatsapp.md):
+Journey Optimizer B2B Edition wertet die folgenden XDM-Attribute für das WhatsApp-Einverständnis aus, wenn Nachrichten über einen konfigurierten [WhatsApp-Kanal](../admin/configure-channels-whatsapp.md) gesendet werden:
 
 | XDM-Attribut | `y` | `n` | Kein Wert |
 | --- | --- | --- | --- |
@@ -92,10 +100,3 @@ Beachten Sie Folgendes für das WhatsApp-Einverständnis:
 * Wenn der globale WhatsApp-Attributwert (`consents.marketing.whatsApp.val`) vorhanden ist, wird er zur Einverständnisbewertung verwendet.
 * Wenn der globale Attributwert nicht vorhanden ist, aber ein absenderspezifischer Eintrag vorhanden ist, wird der absenderspezifische Eintrag zur Einverständnisbewertung verwendet.
 * Wenn für keines der Attribute ein Wert vorhanden ist, wird die Person als Opt-out behandelt.
-
-## Nicht unterstützt {#not-supported}
-
-Die folgenden einverständnisbezogenen Funktionen werden derzeit in Journey Optimizer B2B Edition nicht unterstützt:
-
-* AEP-Einverständnisrichtlinien
-* Marketing-Attribute (`consents.marketing.preferred`)
