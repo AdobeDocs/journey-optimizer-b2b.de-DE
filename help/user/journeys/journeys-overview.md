@@ -35,7 +35,7 @@ In Journey Optimizer B2B Edition sind Journey automatisierte, mehrstufige Accoun
 
 Journey Optimizer B2B Edition unterstützt zwei Journey-Typen:
 
-* **Account-Journey** - Optimieren Sie die Nachfragegenerierung und die Kaufgruppenqualifizierung und steigern Sie die Nachfrage nach Ihren Akquise-, Upsell-/Crosssell- und Kundenbindungsprogrammen. Passen Sie Ihre Journeys an die individuellen Bedürfnisse jeder Käufergruppe und jedes Mitglieds einer Käufergruppe an, indem Sie automatisierte Interaktionen für E-Mails, SMS, Ereignisse und mehr verwenden.
+* **Account-Journey** - Optimieren Sie die Nachfragegenerierung und die Kaufgruppenqualifizierung und steigern Sie die Nachfrage nach Ihren Akquise-, Upsell-/Crosssell- und Aufbewahrungsprogrammen. Passen Sie Ihre Journeys an die individuellen Bedürfnisse jeder Käufergruppe und jedes Mitglieds einer Käufergruppe an, indem Sie automatisierte Interaktionen für E-Mails, SMS, Ereignisse und mehr verwenden.
 
   ![Video](../../assets/do-not-localize/icon-video.svg){width="30"} [Übersichtsvideo zur Account-Journey ansehen](#overview-video)
 
@@ -55,25 +55,25 @@ Erste Schritte mit dem ersten Journey:
 
 >[!BEGINTABS]
 
->[!TAB Account Journey]
+>[!TAB Konto-Journey]
 
-Erweitern Sie im linken Navigationsbereich die Option **[!UICONTROL Journey-]** und klicken Sie auf **[!UICONTROL Account-Journey]**.
+Erweitern Sie im linken Navigationsbereich die Option **[!UICONTROL Journey-Verwaltung]** und klicken Sie auf **[!UICONTROL Account-Journey]**.
 
 Um die angezeigte Liste nach Namen zu filtern, geben Sie im Tool _Suchen_ oben in der Liste Text ein.
 
 ![Filtern der Liste der Konto-Journeys](./assets/account-journeys-list-search-filter.png){width="800" zoomable="yes"}
 
->[!TAB Personen-Journey ]
+>[!TAB Personen-Journey]
 
-Erweitern Sie im linken Navigationsbereich die Option **[!UICONTROL Journey-]** und klicken Sie auf **[!UICONTROL Personen-Journey]**.
+Erweitern Sie im linken Navigationsbereich die Option **[!UICONTROL Journey-Verwaltung]** und klicken Sie auf **[!UICONTROL Personen-Journey]**.
 
 Um die angezeigte Liste nach Namen zu filtern, geben Sie im Tool _Suchen_ oben in der Liste Text ein.
 
-![Filtern Sie die Liste der Journey](./assets/person-journeys-list-search-filter.png){width="800" zoomable="yes"}
+![Liste der Journey von Personen filtern](./assets/person-journeys-list-search-filter.png){width="800" zoomable="yes"}
 
 >[!ENDTABS]
 
-### Journey von Listenspalten
+### Journey der Listenspalten
 
 Die Listenseite Journey enthält die folgenden Spalten:
 
@@ -86,13 +86,13 @@ Die Listenseite Journey enthält die folgenden Spalten:
 * [!UICONTROL Veröffentlicht auf]
 * [!UICONTROL Veröffentlicht von]
 * [!UICONTROL Startdatum]
-* [!UICONTROL Enddatum]
+* Enddatum [!UICONTROL 1]
 
-Sie können die Liste nach _[!UICONTROL Status]_, _[!UICONTROL Erstellungsdatum]_ oder _[!UICONTROL Letzte Aktualisierung)]_, indem Sie auf die Spaltenüberschrift klicken.
+Sie können die Liste nach _[!UICONTROL Status]_, _[!UICONTROL Erstellungsdatum]_ oder _[!UICONTROL Letzte Aktualisierung]_ sortieren, indem Sie auf die Spaltenüberschrift klicken.
 
-Um die in der Tabelle angezeigten Spalten anzupassen (ein-/auszublenden), klicken Sie auf das Symbol _Tabelle anpassen_ (![Tabelle anpassen](../assets/do-not-localize/icon-column-settings.svg) ) in der oberen rechten Ecke. Aktivieren oder deaktivieren Sie die Kontrollkästchen im Dialogfeld und klicken Sie auf **[!UICONTROL Übernehmen]**.
+Um die in der Tabelle angezeigten Spalten anzupassen (ein-/auszublenden), klicken Sie auf das Symbol _Tabelle anpassen_ ( ![Tabelle anpassen](../assets/do-not-localize/icon-column-settings.svg) ) in der oberen rechten Ecke. Aktivieren oder deaktivieren Sie die Kontrollkästchen im Dialogfeld und klicken Sie auf **[!UICONTROL Übernehmen]**.
 
-![Wählen Sie die Spalten aus, die in der Liste Journey angezeigt werden sollen](./assets/account-journeys-list-columns.png){width="800" zoomable="yes"}
+![Wählen Sie die Spalten aus, die in der Liste &quot;Journey&quot; angezeigt werden sollen](./assets/account-journeys-list-columns.png){width="800" zoomable="yes"}
 
 ### Journey-Status
 
@@ -100,11 +100,11 @@ Der Status einer Journey kann sich entsprechend den von Ihnen durchgeführten Ak
 
 | Status | Beschreibung | Verfügbare Aktionen |
 | ------ | ----------- | ----------------- |
-| _&#x200B;**Entwurf**&#x200B;_ | Eine unveröffentlichte Journey, die bearbeitet werden kann. | <li>[Veröffentlichen](./create-publish-journey.md#publish-a-journey)<li>[Duplizieren](#duplicate-journey) <li>[Löschen](#delete-journey) |
-| _&#x200B;**Live**&#x200B;_ | Der Journey-Status ändert sich von _Entwurf_ zu _Live_, wenn eine Journey veröffentlicht wird. In diesem Status kann sie nicht mehr bearbeitet werden. | <li>[Duplizieren](#duplicate-journey)<li>[Für neue Eintritte schließen](#close-to-new-entries) <li>[Abbrechen](#abort-journey) |
-| _&#x200B;**Für neue Eintritte geschlossen**&#x200B;_ | Der Journey-Status ändert sich von _Live_ zu _Für neue Eintritte geschlossen_, wenn Sie in der oberen Navigation auf [!UICONTROL Für neue Eintritte schließen] klicken. | <li>[Duplizieren](#duplicate-journey) <li>[Abbrechen](#abort-journey) |
-| _&#x200B;**Abgebrochen**&#x200B;_ | Der Journey-Status ändert sich von _Live_ oder _Für neue Eintritte geschlossen_, wenn Sie eine Journey abbrechen. Eine abgebrochene Journey kann nicht neu gestartet werden. | <li>[Duplizieren](#duplicate-journey) <li>[Löschen](#delete-journey) |
-| _&#x200B;**Beendet**&#x200B;_ | Wenn alle Mitglieder der Konto- oder Personen-Zielgruppe auf einer Journey die Journey abschließen, ändert sich der Status von _Live_ oder _Geschlossen zu neuen Einträgen_ zu _Abgeschlossen_. | <li>[Duplizieren](#duplicate-journey) <li>[Löschen](#delete-journey) |
+| _**Entwurf**_ | Eine unveröffentlichte Journey, die bearbeitet werden kann. | <li>[Veröffentlichen](./create-publish-journey.md#publish-a-journey)<li>[Duplizieren](#duplicate-journey) <li>[Löschen](#delete-journey) |
+| _**Live**_ | Der Journey-Status ändert sich von _Entwurf_ in _Live_, wenn eine Journey veröffentlicht wird. In diesem Status kann sie nicht mehr bearbeitet werden. | <li>[Duplizieren](#duplicate-journey)<li>[Für neue Eintritte schließen](#close-to-new-entries) <li>[Abbrechen](#abort-journey) |
+| _**Für neue Eintritte geschlossen**_ | Der Journey-Status ändert sich von _Live_ zu _Für neue Eintritte geschlossen_, wenn Sie in der oberen Navigation auf [!UICONTROL Für neue Eintritte schließen] klicken. | <li>[Duplizieren](#duplicate-journey) <li>[Abbrechen](#abort-journey) |
+| _**Abgebrochen**_ | Der Journey-Status ändert sich von _Live_ oder _Für neue Eintritte geschlossen_, wenn Sie eine Journey abbrechen. Eine abgebrochene Journey kann nicht neu gestartet werden. | <li>[Duplizieren](#duplicate-journey) <li>[Löschen](#delete-journey) |
+| _**Beendet**_ | Wenn alle Mitglieder der Konto- oder Personen-Zielgruppe auf einer Journey die Journey abschließen, ändert sich der Status von _Live_ oder _Geschlossen zu neuen Einträgen_ zu _Abgeschlossen_. | <li>[Duplizieren](#duplicate-journey) <li>[Löschen](#delete-journey) |
 
 ## Journey-Maps
 
@@ -118,7 +118,7 @@ Die Kopfzeile jeder Journey-Zuordnung enthält:
 * Tool „Bearbeiten“ für den Journey-Namen (![Symbol Bearbeiten](../assets/do-not-localize/icon-edit.svg) _Bearbeiten_-Symbol)
 * [Status](#journey-status) der Journey
 
-In der Journey-Zuordnung können Sie [Knoten hinzufügen](./create-publish-journey.md#add-a-node) und [den Journey-Fluss definieren](./create-publish-journey.md#add-and-delete-a-path).
+Aus der Journey-Zuordnung können Sie [die Knoten hinzufügen](./create-publish-journey.md#add-a-node) und [den Journey-Fluss definieren](./create-publish-journey.md#add-and-delete-a-path).
 
 ## Journey-Aktionen
 
@@ -130,7 +130,7 @@ Wenn Sie eine Live- oder geplante Journey abbrechen (stoppen), stoppen Accounts 
 
 >[!IMPORTANT]
 >
->Wenn die Journey auf einer anderen Journey von einem &quot;_Aktion ausführen_-Knoten mit der Aktion _[!UICONTROL Konto zu (anderer) Journey hinzufügen]_ verwendet wird, blockiert das Abbrechen der Journey diese Aktion auf dieser Journey.
+>Wenn die Journey auf einer anderen Journey von einem _Aktionsknoten_ mit der Aktion _[!UICONTROL Konto zu (anderer) Journey hinzufügen]_ verwendet wird, wird die Aktion auf dieser Journey abgebrochen.
 
 1. Klicken Sie auf den Namen der Journey, um sie zu öffnen.
 
@@ -146,7 +146,7 @@ Wenn Sie eine Live-Journey schließen, setzen die derzeit in der Journey befindl
 
 >[!IMPORTANT]
 >
->Wenn die Journey auf einer anderen Journey von einem &quot;_Aktion ausführen_-Knoten mit der Aktion _[!UICONTROL Konto zu (anderem) Journey hinzufügen]_ verwendet wird, blockiert das Schließen auf neue Einträge diese Aktion von dieser Journey.
+>Wenn die Journey auf einer anderen Journey von einem _Aktionsknoten_ mit der Aktion _[!UICONTROL Konto zu (anderer) Journey hinzufügen]_ verwendet wird, blockiert das Schließen auf neue Einträge diese Aktion von dieser Journey.
 
 1. Klicken Sie auf den Namen der Journey, um sie zu öffnen.
 
@@ -158,7 +158,7 @@ Wenn Sie eine Live-Journey schließen, setzen die derzeit in der Journey befindl
 
 Die Aktion „Duplizieren“ ähnelt einer Klonfunktion, wobei eine duplizierte Journey aber keine erstellten Journey-Inhalts-Assets enthält. Sie können die Details für die Journey oder eine einfache _Struktur_ der Fluss- und Pfadstruktur duplizieren.
 
-1. Klicken Sie auf das _Mehr_-Symbol (**…**) neben dem Journey-Namen und wählen Sie **[!UICONTROL Duplizieren]**.
+1. Klicken Sie auf das Symbol _Mehr_ (**…**) neben dem Journey-Namen und wählen Sie **[!UICONTROL Duplizieren]**.
 
    ![Klicken auf das Symbol „…“ und Wählen der Option „Duplizieren“](./assets/account-journeys-list-more-menu.png){width="450"}
 
@@ -190,7 +190,7 @@ Die Aktion „Duplizieren“ ähnelt einer Klonfunktion, wobei eine duplizierte 
 
 Verwenden Sie die Aktion „Löschen“, um eine Journey dauerhaft zu löschen. Live-Journeys oder geplante Journeys können nicht gelöscht werden.
 
-1. Klicken Sie auf das _Mehr_-Symbol (**…**) neben dem Journey-Namen und wählen Sie **[!UICONTROL Löschen]**.
+1. Klicken Sie auf das Symbol _Mehr_ (**…**) neben dem Journey-Namen und wählen Sie **[!UICONTROL Löschen]**.
 
    Je nach Status der Journey können Sie auch über die Journey-Details oder die Journey-Zuordnung auf die Löschaktion zugreifen:
 
@@ -202,7 +202,7 @@ Verwenden Sie die Aktion „Löschen“, um eine Journey dauerhaft zu löschen. 
 
 ## Überprüfen des Kontofortschritts
 
-Für eine veröffentlichte Account-Journey mit dem _Live_-, _Closed to new entries_-, _Aborted_- oder _Finished_-Status öffnen Sie die Journey-Map, um den Account-Fortschritt für die Journey-Knoten zu überprüfen. Jeder Knoten in der Map zeigt die Anzahl der Konten an, die diesen Knoten erreichen, sowie bei Live-Journeys die Anzahl der Konten, die sich aktuell an diesem Knoten befinden.
+Für eine veröffentlichte Account-Journey in einem _Live_-, _Closed to New Entries_-, _Abgebrochen_- oder _Abgeschlossen_-Status öffnen Sie die Journey-Zuordnung, um den Kontofortschritt für die Journey-Knoten zu überprüfen. Jeder Knoten in der Map zeigt die Anzahl der Konten an, die diesen Knoten erreichen, sowie bei Live-Journeys die Anzahl der Konten, die sich aktuell an diesem Knoten befinden.
 
 ![Informationen zum Kontofortschritt an den Journey-Knoten](./assets/node-account-progression-observability.png){width="400"}
 
@@ -212,4 +212,4 @@ Wenn Sie den Knoten auswählen, klicken Sie auf die Zahl, um eine Liste der Kont
 
 ## Übersichtsvideo zur Account-Journey {#overview-video}
 
->[!VIDEO](https://video.tv.adobe.com/v/3443216/?captions=ger&learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3443202/?learn=on)
