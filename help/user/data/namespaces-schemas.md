@@ -40,13 +40,13 @@ Das Journey Optimizer B2B Edition-Setup umfasst die Konfiguration der Experience
 
 >[!AVAILABILITY]
 >
->- Damit Ihre B2B-Schemata im [Echtzeit-Kundenprofil](https://experienceleague.adobe.com/de/docs/experience-platform/profile/home){target="_blank"} qualifiziert werden können, benötigen Sie Zugriff auf [Adobe Real-Time Customer Data Platform B2B edition](https://experienceleague.adobe.com/de/docs/experience-platform/rtcdp/intro/rtcdpb2b-intro/b2b-overview){target="_blank"}.
+>- Damit Ihre B2B-Schemata sich im [Echtzeit-Kundenprofil](https://experienceleague.adobe.com/de/docs/experience-platform/profile/home){target="_blank"} qualifizieren, benötigen Sie Zugriff auf [Adobe Real-Time Customer Data Platform B2B edition](https://experienceleague.adobe.com/de/docs/experience-platform/rtcdp/intro/rtcdpb2b-intro/b2b-overview){target="_blank"}.
 >
 >- Ihre Experience Platform B2B-Entitäten müssen die Standardbeziehungen verwenden, die im Handbuch [B2B-Namespaces und -Schemata](https://experienceleague.adobe.com/de/docs/experience-platform/rtcdp/schemas/b2b){target="_blank"} beschrieben sind.
 
 Überprüfen Sie die folgenden Informationen zur zugrunde liegenden Einrichtung für die Namespaces und Schemas, die mit B2B-Quellen verwendet werden sollen. Außerdem enthält es Details zur Konfiguration Ihres Postman-Automatisierungsprogramms, das zum Generieren von B2B-Namespaces und -Schemata erforderlich ist.
 
-Eine Zusammenfassung aller exportierten Datensätze und Details auf Feldebene für die wichtigsten Datensätze finden Sie unter [Adobe Journey Optimizer B2B Edition Adobe Experience Platform-Exportdatensätze](./aep-exported-datasets.md).
+Eine Zusammenfassung aller exportierten Datensätze und Details auf Feldebene für die wichtigsten Datensätze finden Sie unter [Exportdatensätze von Adobe Journey Optimizer B2B Edition Adobe Experience Platform](./aep-exported-datasets.md).
 
 ## Einrichten des Dienstprogramms zur automatischen Generierung
 
@@ -79,7 +79,7 @@ Wenn eine Experience Platform-Entwicklerkonsole und [!DNL Postman] eingerichtet 
 
 ### Skripte ausführen
 
-Nachdem die Umgebungswerte eingerichtet sind, verwenden Sie die [!DNL Postman], um das Skript zum Erstellen der Namespaces und Schemata auszuführen. Wählen Sie den Stammordner des Dienstprogramms zur automatischen Generierung und dann **[!DNL Run]** in der oberen Kopfzeile aus.
+Nachdem die Umgebungswerte eingerichtet sind, verwenden Sie die [!DNL Postman], um das Skript zum Erstellen der Namespaces und Schemata auszuführen. Select legt den Stammordner des Dienstprogramms zur automatischen Generierung fest und wählt dann **[!DNL Run]** in der oberen Kopfzeile aus.
 
 ![Stammordner des Generators „Namespaces und Schemata“ in der Postman-Benutzeroberfläche](./assets/namespaces-schemas-postman-root-folder.png){width="500" zoomable="yes"}
 
