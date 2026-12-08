@@ -1,6 +1,6 @@
 ---
 title: XDM-Standardfelder
-description: Überprüfen Sie die Standardattributfelder, die zwischen Adobe Experience Platform und Journey Optimizer B2B edition synchronisiert werden.
+description: Informieren Sie sich über die Standardattributfelder, die zwischen Adobe Experience Platform und Journey Optimizer B2B Edition synchronisiert werden.
 feature: Data Management, Integrations
 role: User
 exl-id: 8c65fdec-e32d-4ba8-be7b-48522cc3dace
@@ -22,16 +22,14 @@ topic_v2:
     internal-label: Data management
 autotag-review: 2026-03-27T22:51:15.469Z
 TQID: https://experienceleague.adobe.com/7GJOfL-V3OmCfzdgBIMFSxxLgwpw2Yuk0iBbmModKqQ
-source-git-commit: 9baf03a1ddc1733385b0398ffadde8f548c431cc
+source-git-commit: 1d739148fbf05e510451628fe49892c016211d1b
 workflow-type: tm+mt
-source-wordcount: 1221
-ht-degree: 100%
-
+source-wordcount: '1242'
+ht-degree: 98%
 ---
-
 # XDM-Standardfelder
 
-Konto-Zielgruppendaten werden als Attribute sowohl in der Klasse XDM Business Account als auch in der Klasse XDM Business Person gespeichert. Die Daten werden regelmäßig zwischen Adobe Experience Platform und Journey Optimizer B2B edition synchronisiert. In den folgenden Abschnitten werden die Standardsätze von Attributen aufgeführt.
+Daten von Kontozielgruppen werden als Attribute sowohl in der Klasse „XDM Business Account“ als auch in der Klasse „XDM Business Person“ gespeichert. Die Daten werden in regelmäßigen Abständen zwischen Adobe Experience Platform und Journey Optimizer B2B Edition synchronisiert. In den folgenden Abschnitten werden die Standardsätze von Attributen aufgeführt. Die Datentypen und Wertbeschränkungen, die für diese und andere verwaltete Felder gelten, finden Sie unter [Unterstützte Feldtypen und Beschränkungen](./xdm-field-management.md#field-types-limits).
 
 >[!TIP]
 >
@@ -39,7 +37,7 @@ Konto-Zielgruppendaten werden als Attribute sowohl in der Klasse XDM Business Ac
 
 >[!NOTE]
 >
->Data Mirror und relationale Schemata stehen Lizenzinhabern von Adobe Journey Optimizer Orchestered Campaign zur Verfügung. Sie sind auch als eingeschränkte Version für Customer Journey Analytics-Benutzende verfügbar, abhängig von Ihrer Lizenz und der Aktivierung von Funktionen. Wenden Sie sich an den Adobe-Support, um Zugang zu erhalten. Relationale Schemata sind auch als eingeschränkte Version für Adobe Journey Optimizer B2B edition verfügbar.
+>Data Mirror und relationale Schemata stehen Lizenzinhabern von Adobe Journey Optimizer Orchestered Campaign zur Verfügung. Sie sind auch als eingeschränkte Version für Customer Journey Analytics-Benutzende verfügbar, abhängig von Ihrer Lizenz und der Aktivierung von Funktionen. Wenden Sie sich an Ihren Adobe-Kontakt, um Zugriff zu erhalten. Relationale Schemata sind auch als eingeschränkte Version für Adobe Journey Optimizer B2B Edition verfügbar.
 
 ## Personenbeziehungsattribute für XDM Business-Konto
 
@@ -47,29 +45,29 @@ Konto-Zielgruppendaten werden als Attribute sowohl in der Klasse XDM Business Ac
 | --- | --- | --- | --- | --- |
 | `personRoles` | Personenrollen | Rolle | Zeichenfolgen-Array | Ein Array von Rollen, die der Person im Konto zugeordnet sind, z. B. `owner, accountant, designer`. |
 
-## XDM-Geschäftspersonenattribute
+## Attribute für „XDM Business Person“
 
 >[!IMPORTANT]
 >
->Das Attribut für die E-Mail-Adresse ist erforderlich und muss ausgefüllt werden, damit es ordnungsgemäß funktioniert. Standardmäßig verwendet das System `workEmail.Address`. Wenn Sie ein anderes Attribut verwenden möchten, wenden Sie sich an den Adobe-Support, bevor Sie Journey veröffentlichen, um eine ordnungsgemäße Konfiguration sicherzustellen.<br/>
+>Das Attribut für die E-Mail-Adresse ist erforderlich und muss befüllt werden, damit die Funktionalität ordnungsgemäß gewährleistet ist. Standardmäßig verwendet das System `workEmail.Address`. Wenn Sie ein anderes Attribut verwenden möchten, wenden Sie sich an den Adobe-Support, bevor Sie Journey veröffentlichen, um eine ordnungsgemäße Konfiguration sicherzustellen.<br/>
 >
 >Stellen Sie sicher, dass das E-Mail-Attribut nicht null ist, da dies Auswirkungen auf die Datensynchronisierung und nachgelagerte Prozesse haben kann.
-><ul><li>Wenn das E-Mail-Attribut in Real-Time CDP B2B null ist und die Person in Journey Optimizer B2B edition vorhanden ist, wird das Attribut in Journey Optimizer B2B edition bei der Synchronisierung mit einem Nullwert überschrieben. Anschließend wird es in Marketo Engage als Null beibehalten.<li>Wenn das E-Mail-Attribut in Real-Time CDP B2B null ist und die Person nicht in Journey Optimizer B2B edition vorhanden ist, wird der Personendatensatz nicht synchronisiert.<ul/>
+><ul><li>Wenn das E-Mail-Attribut in Real-Time CDP B2B null ist und die Person in Journey Optimizer B2B Edition vorhanden ist, wird das Attribut in Journey Optimizer B2B Edition bei der Synchronisierung mit einem Nullwert überschrieben. Anschließend wird es in Marketo Engage als Null beibehalten.<li>Wenn das E-Mail-Attribut in Real-Time CDP B2B null ist und die Person nicht in Journey Optimizer B2B Edition vorhanden ist, wird der Personeneintrag nicht synchronisiert.<ul/>
 
 | [Eigenschaft](https://github.com/adobe/xdm/blob/master/docs/reference/mixins/profile/b2b-person-details.schema.md){target="_blank"} | Anzeigename | Journey Optimizer B2B-Anzeigename | Datentyp | Beschreibung |
 | --- | --- | --- | --- | --- |
 | `b2b.isMarketingSuspended` | Indikator für ausgesetztes Marketing | Marketing eingestellt | Boolesch | Der Wert gibt an, ob das Marketing für die Person ausgesetzt wird. |
 | `b2b.marketingSuspendedCause` | Marketing angehalten – Grund | Marketing angehalten – Grund | String | Wenn das Marketing für die Person ausgesetzt wird, gibt diese Eigenschaft den Grund dafür an. |
 | `b2b.personStatus` | Personen-Status | Lead-Status | String | Feld, das den aktuellen Marketing-/Verkaufsstatus der Person aufzeichnet. |
-| `consents.marketing.email.reason` | Grund für die Abmeldung | Ursache für Abbestellung | String | Grund für die Abmeldung von E-Mails. |
+| `consents.marketing.email.reason` | Grund für die Abmeldung | Ursache für Abbestellung | String | Grund für das E-Mail-Opt-out. |
 | `consents.marketing.email.val` | Abbestellt | Abbestellt | String | Wenn die Abmeldung wahr ist (z. B. Wert = 1), dann wird `consents.marketing.email.val` als (n) festgelegt. Wenn die Abmeldung „false“ ist (z. B. Wert = 0), dann wird `consents.marketing.email.val` als null festgelegt. |
 | `extendedWorkDetails.jobTitle` | Jobtitel | Jobtitel | String | Berufsbezeichnung der Person. |
 | `faxPhone.number` | Zahl | Faxnummer | String | Faxnummer. |
 | `mobilePhone.number` | Zahl | Mobiltelefonnummer | String | Die der Person zugeordnete Mobiltelefonnummer. |
 | `person.birthDate` | Geburtsdatum (JJJJ-MM-TT) | Geburtsdatum | String | Das vollständige Datum, an dem eine Person geboren wurde. JJJJ-MM-TT |
-| `person.name.courtesyTitle` | Höflichkeitstitel | Anrede | String | Normalerweise eine Abkürzung des Titels, des Ehrentitels oder der Anrede einer Person. Der Höflichkeits-Titel wird in Eröffnungstexten vor dem vollständigen Namen oder Nachnamen verwendet. Zum Beispiel Mr., Ms. oder Dr. |
+| `person.name.courtesyTitle` | Höflichkeitstitel | Anrede | String | Normalerweise eine Abkürzung des Titels, des Ehrentitels oder der Anrede einer Person. Die Höflichkeitsanrede wird in Eröffnungstexten vor dem vollständigen Namen oder Nachnamen verwendet. Zum Beispiel Mr., Ms. oder Dr. |
 | `person.name.firstName` | Vorname | Vorname | String | Das erste Segment des Namens in der geschriebenen Reihenfolge, die am häufigsten in der Sprache des Namens akzeptiert wird. In vielen Kulturen ist es der bevorzugte persönliche oder Vorname. Die Eigenschaften firstName und lastName wurden eingeführt, um die Kompatibilität mit vorhandenen Systemen zu gewährleisten, die Namen auf vereinfachte, nicht semantische und nicht internationalisierbare Weise modellieren. Die Verwendung von `xdm:fullName` ist immer vorzuziehen. |
-| `person.name.lastName` | Nachname | Nachname | String | Das letzte Segment des Namens in der geschriebenen Reihenfolge, die am häufigsten in der Sprache des Namens akzeptiert wird. In vielen Kulturen ist es der vererbte Familienname, Familienname, Vatername oder Matronymname. Die Eigenschaften firstName und lastName wurden eingeführt, um die Kompatibilität mit vorhandenen Systemen zu gewährleisten, die Namen auf vereinfachte, nicht semantische und nicht internationalisierbare Weise modellieren. Die Verwendung von `xdm:fullName` ist immer vorzuziehen. |
+| `person.name.lastName` | Nachname | Nachname | String | Das letzte Segment des Namens in der geschriebenen Reihenfolge, die am häufigsten in der Sprache des Namens akzeptiert wird. In vielen Kulturen ist es der vererbte Familienname, Nachname, Name des Vaters oder der Mutter. Die Eigenschaften firstName und lastName wurden eingeführt, um die Kompatibilität mit vorhandenen Systemen zu gewährleisten, die Namen auf vereinfachte, nicht semantische und nicht internationalisierbare Weise modellieren. Die Verwendung von `xdm:fullName` ist immer vorzuziehen. |
 | `person.name.middleName` | Zweiter Vorname | Zweiter Vorname | String | Zwischen dem Vor- und dem Nachnamen angegebene mittlere, alternative oder zusätzliche Namen. |
 | `workAddress.city ` | Stadt | Stadt | String | Der Name der Stadt. |
 | `workAddress.country` | Land | Land | String | Der Name des von der Regierung verwalteten Gebiets. Anders als `xdm:countryCode` handelt es sich um ein Freiformfeld, das den Ländernamen in einer beliebigen Sprache enthalten kann. |
@@ -84,7 +82,7 @@ Konto-Zielgruppendaten werden als Attribute sowohl in der Klasse XDM Business Ac
 
 >[!IMPORTANT]
 >
->Das Attribut `accountName` ist erforderlich. Wenn es für ein Konto in einer Konto-Zielgruppe leer ist, wird dieses Konto nicht aufgenommen und in den Konto-Journey und Einkaufsgruppen, die auf die Zielgruppe verweisen, weggelassen.
+>Das Attribut `accountName` ist erforderlich. Wenn es für ein Konto in einer Kontozielgruppe leer ist, wird dieses Konto nicht aufgenommen und in den Konto-Journeys und Käufergruppen weggelassen, die auf die Zielgruppe verweisen.
 
 | [Eigenschaft](https://github.com/adobe/xdm/blob/master/docs/reference/mixins/account/account-details.schema.md){target="_blank"} | Anzeigename | Journey Optimizer B2B-Anzeigename | Datentyp | Beschreibung |
 | --- | --- | --- | --- | --- |
@@ -97,12 +95,12 @@ Konto-Zielgruppendaten werden als Attribute sowohl in der Klasse XDM Business Ac
 | `accountName` | Name | Name | Zeichenfolge | **Erforderliches Feld** <br/>Name der Firma. In diesem Feld sind bis zu 255 Zeichen zulässig. |
 | `accountOrganization.annualRevenue.amount` | Jahresumsatz | Jahresumsatz | Zahl | Geschätzte Höhe des Jahresumsatzes der Organisation. |
 | `accountOrganization.industry` | Branche | Branche | String | Die der Organisation zugeschriebene Branche. Es handelt sich um ein Freiformfeld, und es wird empfohlen, einen strukturierten Wert für Abfragen zu verwenden oder die `xdm:classifier`-Eigenschaft zu verwenden. |
-| `accountOrganization.logoUrl` | Logo-URL | Logo-URL | String | Pfad, der mit der URL einer Salesforce-Instanz (z. B. `https://yourInstance.salesforce.com/`) kombiniert werden soll, um eine URL zu generieren, mit der das mit dem Account verknüpfte Profilbild der Social Media angefordert werden kann. Die generierte URL gibt eine HTTP-Umleitung (Code 302) zum Profilbild der Social Media für das Konto zurück. |
+| `accountOrganization.logoUrl` | Logo-URL | Logo-URL | String | Pfad, der mit der URL einer Salesforce-Instanz (z. B. `https://yourInstance.salesforce.com/`) kombiniert werden soll, um eine URL zu generieren, mit der das mit dem Account verknüpfte Profilbild der Social Media angefordert werden kann. Die generierte URL gibt den HTTP-Status-Code 302 zurück und leitet zum Profilbild im sozialen Netzwerk für das Konto um. |
 | `accountOrganization.numberOfEmployees` | Anzahl der Mitarbeiter | Anzahl Mitarbeiter | Ganzzahl | Die Anzahl der Mitarbeiter in der Organisation. |
 | `accountOrganization.SICCode` | SIC-Code | SIC-Code | String | Der Standard Industrial Classification (SIC)-Code ist ein vierstelliger Code, der die Wirtschaftszweige, zu denen Unternehmen gehören, anhand ihrer Geschäftstätigkeit kategorisiert. |
 | `accountOrganization.website` | Website-URL | Domänenname | String | Die URL der Website der Organisation. |
 | `accountPhone.number` | Nicht zutreffend | Telefonnummer des Kontos | String | Die dem Konto zugeordnete Telefonnummer. |
-| `accountSourceType` | Nicht zutreffend | Quellentyp | String | Source-Typ für das Konto. |
+| `accountSourceType` | Nicht zutreffend | Quellentyp | String | Quelltyp für das Konto. |
 
 <!--
  ## XDM Business Opportunity attributes
