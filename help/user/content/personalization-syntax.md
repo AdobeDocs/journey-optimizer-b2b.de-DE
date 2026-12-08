@@ -40,7 +40,7 @@ ht-degree: 49%
 
 Ausdrücke im [!DNL Journey Optimizer B2B Edition] [Personalisierungseditor](./personalization.md#personalization-editor) basieren auf der Vorlagensyntax _Handlebars_. Sie verwendet eine Vorlage und ein Eingabeobjekt, um HTML oder andere Textformate zu generieren. Handlebars-Vorlagen sehen wie normaler Text mit eingebetteten Handlebars-Ausdrücken aus.
 
-Weitere Informationen zu Handlebars und seiner Funktionsweise finden Sie in der [HandlebarsJS-Dokumentation](https://handlebarsjs.com/){target="_blank"}.
+Weitere Informationen zu Handlebars und zu seiner Funktionsweise finden Sie in der [HandlebarsJS-Dokumentation](https://handlebarsjs.com/){target="_blank"}.
 
 ## Allgemeine Regeln
 
@@ -57,7 +57,7 @@ Dabei gilt:
 
   >[!NOTE]
   >
-  >Die Attributstruktur wird in einem [Adobe Experience Platform-XDM-Schema definiert](https://experienceleague.adobe.com/de/docs/experience-platform/xdm/home){target="_blank"}.
+  >Die Attributstruktur ist in einem [Adobe Experience Platform-XDM-Schema](https://experienceleague.adobe.com/de/docs/experience-platform/xdm/home){target="_blank"} definiert.
 
 * Kennungen können jedes beliebige Unicode-Zeichen sein, mit Ausnahme der folgenden:
 
@@ -69,7 +69,7 @@ Dabei gilt:
 
 * Die Wörter **true**, **false**, **null** und **undefined** sind nur im ersten Teil eines Pfadausdrucks zulässig.
 
-* In Handlebars werden den von {\{expression}\} zurückgegebenen Werten _HTML-Escape-Zeichen_. Wenn der Ausdruck `&` enthält, wird die Ausgabe mit HTML-Escape-Zeichen als `&amp;` generiert. Wenn ein Wert nicht mit einem Escape-Zeichen versehen werden soll, verwenden Sie +triple-stash_.
+* In Handlebars werden den von {\{expression}\} zurückgegebenen Werten _HTML-Escape-Zeichen hinzugefügt_. Wenn der Ausdruck `&` enthält, wird die Ausgabe mit HTML-Escape-Zeichen als `&amp;` generiert. Wenn ein Wert nicht mit einem Escape-Zeichen versehen werden soll, verwenden Sie +triple-stash_.
 
 <!--
  For example:
@@ -77,7 +77,7 @@ Dabei gilt:
     If the value of the field `profile.person.name` is _Mark & Mary_, the `{\{profile.person.name}\}` value generates as `Mark &amp; Mary` and `{\{\{profile.person.name}}}` renders as `Mark & Mary`. 
 -->
 
-* Für Argumente mit literalen Funktionen unterstützt der Sprach-Parser für Vorlagen keinen einfachen umgekehrten Schrägstrich (`\`) ohne Escape-Zeichen. Dieses Zeichen muss mit einem zusätzlichen umgekehrten Schrägstrich (`\`) mit Escape-Sequenz versehen werden. Beispiel :
+* Für Argumente mit literalen Funktionen unterstützt der Sprach-Parser für Vorlagen keinen einfachen umgekehrten Schrägstrich (`\`), der nicht escaped ist. Dieses Zeichen muss mit einem zusätzlichen umgekehrten Schrägstrich (`\`) mit Escape-Sequenz versehen werden. Beispiel :
 
   ```
   {%= regexGroup("abc@xyz.com","@(\\w+)", 1)%}
