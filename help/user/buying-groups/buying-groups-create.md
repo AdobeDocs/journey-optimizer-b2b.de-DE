@@ -1,6 +1,6 @@
 ---
 title: Erstellen von Einkaufsgruppen
-description: Erstellen Sie automatisierte Einkaufsgruppen, indem Sie Lösungsinteressen und Account-Zielgruppen für zielgerichtete Account-Journey in Journey Optimizer B2B edition auswählen.
+description: Erstellen Sie automatisierte Einkaufsgruppen, indem Sie Lösungsinteressen und Account-Zielgruppen für zielgerichtete Account-Journey in Journey Optimizer B2B Edition auswählen.
 feature: Buying Groups
 role: User
 exl-id: 60d0a5f3-cd12-4c36-bdc4-c37c4913ac0a
@@ -20,24 +20,22 @@ level_v2:
     internal-label: Beginner
 autotag-review: 2026-03-30T21:45:20.382Z
 TQID: https://experienceleague.adobe.com/qHzxSCz9m5JzAbc6g0v2y5m4nXs7O2-TALzA-PjA3GE
-source-git-commit: 9baf03a1ddc1733385b0398ffadde8f548c431cc
+source-git-commit: 77228c1dddcf4a22335b3c5725e996e40c61a9cd
 workflow-type: tm+mt
-source-wordcount: 281
+source-wordcount: '281'
 ht-degree: 4%
-
 ---
-
 # Erstellen von Käufergruppen
 
-Nachdem die Einkaufsgruppe erstellt wurde, kann sie über die Option &quot;[&quot; auf einer Account-Journey verwendet &#x200B;](./solution-interests.md).
+Nachdem die Einkaufsgruppe erstellt wurde, kann sie über das [Lösungsangebot](./solution-interests.md) in einer Account-Journey verwendet werden.
 
 1. Klicken Sie in der linken Navigation auf **[!UICONTROL Gruppen kaufen]**.
 
-1. Klicken _[!UICONTROL auf der Seite]_ Einkaufsgruppen **[!UICONTROL oben rechts auf]** Seite auf „Einkaufsgruppen erstellen“.
+1. Klicken Sie oben rechts auf der Seite _[!UICONTROL Einkaufsgruppen]_ auf **[!UICONTROL Einkaufsgruppen erstellen]**.
 
-   ![Klicken Sie auf Einkaufsgruppen erstellen](./assets/buying-groups-create.png){width="700" zoomable="yes"}
+   ![Klicken Sie auf „Einkaufsgruppen erstellen“](./assets/buying-groups-create.png){width="700" zoomable="yes"}
 
-1. Befolgen Sie die Anweisungen auf jeder Seite und klicken Sie auf **[!UICONTROL Weiter]** um fortzufahren.
+1. Befolgen Sie die Anweisungen auf jeder Seite und klicken Sie auf **[!UICONTROL Weiter]**, um fortzufahren.
 
 ![Video](../../assets/do-not-localize/icon-video.svg){width="30"} [Anleitungsvideo ansehen](#how-to-video)
 
@@ -47,17 +45,17 @@ Die erste Seite enthält Anleitungen zu den Voraussetzungen/Komponenten, die zum
 
 ## Komponenten
 
-1. Wählen Sie jede Komponente aus, die Sie verwenden möchten:
+1. Select : Verwenden Sie jede Komponente, die Sie verwenden möchten:
 
-   * **[!UICONTROL Interesse an Lösung]** - Wählen Sie die gewünschte Lösung aus der Liste aus.
+   * **[!UICONTROL Lösungsinteresse]** - Select zeigt das Lösungsinteresse aus der Liste an.
 
    * **[!UICONTROL Konto-Zielgruppe]** - Klicken Sie auf # und wählen Sie eine Konto-Zielgruppe aus der Liste aus.
 
    Unter _[!UICONTROL Eigenschaften]_ wird der Name für die Einkaufsgruppen automatisch (schreibgeschützt) als &lt; Name des Lösungsinteresses > für &lt; Kontoname > generiert.
 
-   ![Klicken Sie auf Einkaufsgruppen erstellen](./assets/buying-groups-create-components.png){width="700" zoomable="yes"}
+   ![Klicken Sie auf „Einkaufsgruppen erstellen“](./assets/buying-groups-create-components.png){width="700" zoomable="yes"}
 
-1. Nachdem Sie die Interessenslösung und die Zielgruppe des Kontos ausgewählt haben, klicken Sie auf **[!UICONTROL Erstellen]**.
+1. Nachdem Sie die Interessenslösung und die Konto-Zielgruppe ausgewählt haben, klicken Sie auf **[!UICONTROL Erstellen]**.
 
 ## Bestätigung
 
@@ -65,9 +63,9 @@ Das Bestätigungsdialogfeld bietet eine Zusammenfassung des Einkaufsgruppenproze
 
 ![Bestätigungsdialog für Einkaufsgruppen erstellen](./assets/buying-groups-create-confirm.png){width="400" zoomable="yes"}
 
-## Aufträge zur Erstellung von Käufergruppen
+## Aufträge zur Käufergruppenerstellung
 
-Der Erstellungsvorgang erstellt automatisch Einkaufsgruppen für jedes neue Konto in der Konto-Zielgruppe. Sie können zur Registerkarte _[!UICONTROL Lösungsinteresse]_ navigieren, auf der die Anzahl der für jedes Lösungsinteresse erstellten Erstellungsaufträge angezeigt wird. Klicken Sie auf die Zahl in der Spalte **[!UICONTROL Einkaufsgruppenerstellungsaufträge]**, um die Liste der Erstellungsaufträge anzuzeigen.
+Der Erstellungsvorgang erstellt automatisch Einkaufsgruppen für jedes neue Konto in der Konto-Zielgruppe. Sie können zur Registerkarte _[!UICONTROL Interesse an Lösung]_ navigieren, auf der die Anzahl der für jede interessierte Lösung erstellten Erstellungsaufträge angezeigt wird. Klicken Sie auf die Zahl in der Spalte **[!UICONTROL Vorgänge bei der Gruppenerstellung]**, um die Liste der Erstellungsvorgänge anzuzeigen.
 
 ![Gruppenaufträge nach Lösungsinteresse kaufen](./assets/solution-interest-buying-group-jobs.png){width="700" zoomable="yes"}
 
@@ -81,4 +79,4 @@ Remove a member of the buying group.
 
 ## Anleitungsvideo
 
->[!VIDEO](https://video.tv.adobe.com/v/3451770/?captions=ger&learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3509254/?learn=on)

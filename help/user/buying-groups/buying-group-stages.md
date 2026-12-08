@@ -26,7 +26,7 @@ level_v2:
 topic_v2:
   - id: d9b663ab-b785-4c49-8fc3-d3dda520c908
     internal-label: Automated decisioning
-source-git-commit: 21fbce544faf291ad01a3301a9981add95442097
+source-git-commit: 77228c1dddcf4a22335b3c5725e996e40c61a9cd
 workflow-type: tm+mt
 source-wordcount: '2326'
 ht-degree: 2%
@@ -35,9 +35,9 @@ ht-degree: 2%
 
 Die Stadien der Einkaufsgruppen verfolgen den Fortschritt der Einkaufsgruppen bei der Konvertierung von Opportunities in Kunden. Verwenden Sie diese Funktion, um den Fortschritt der Einkaufsgruppe zu verfolgen und die nächsten besten Aktionen für Mitglieder der Einkaufsgruppe zu identifizieren.
 
-Definieren Sie die Phasen innerhalb eines einzelnen Staging-Modells, indem Sie mehrere Phasen und den Übergangsfluss zwischen ihnen definieren. Eine oder mehrere Phasen sind für den Eintritt in den Lebenszyklus vorgesehen. Das Modell ermöglicht eine nichtlineare Progression, z. B. von Stufe A zu Stufe B, C oder D. Eine Stufe muss als Erfolgsstufe bezeichnet werden, z. B. ein Kauf oder ein unterzeichneter Vertrag. Optional kann eine weitere Stufe als Fehlerstufe eingestuft werden, z. B. ein abgelehnter Vertrag oder der Kauf einer konkurrierenden Lösung von einem anderen Anbieter. Überwachen Sie diese Phasen über [intelligente Dashboards](../dashboards/intelligent-dashboard.md) die zeigen, wie Einkaufsgruppen in Bezug auf den Abschluss einer Verkaufschance oder die Umwandlung einer Opportunity in einen Kunden vorankommen.
+Definieren Sie die Phasen innerhalb eines einzelnen Staging-Modells, indem Sie mehrere Phasen und den Übergangsfluss zwischen ihnen definieren. Eine oder mehrere Phasen sind für den Eintritt in den Lebenszyklus vorgesehen. Das Modell ermöglicht eine nichtlineare Progression, z. B. von Stufe A zu Stufe B, C oder D. Eine Stufe muss als Erfolgsstufe bezeichnet werden, z. B. ein Kauf oder ein unterzeichneter Vertrag. Optional kann eine weitere Stufe als Fehlerstufe eingestuft werden, z. B. ein abgelehnter Vertrag oder der Kauf einer konkurrierenden Lösung von einem anderen Anbieter. Überwachen Sie diese Phasen über [intelligente Dashboards](../dashboards/intelligent-dashboard.md), die zeigen, wie Einkaufsgruppen in Bezug auf den Abschluss einer Verkaufschance oder die Umwandlung einer Opportunity in einen Kunden vorankommen.
 
-![Beispiel für den Kauf von Gruppenstadien](assets/buying-group-stages-lifecycle-diagram.png){width="800" zoomable="yes"}
+![Beispiel für den Kauf von Gruppenphasen](assets/buying-group-stages-lifecycle-diagram.png){width="800" zoomable="yes"}
 
 ![Video](../../assets/do-not-localize/icon-video.svg){width="30"} [Videoüberblick ansehen](#overview-video)
 
@@ -51,25 +51,25 @@ Sie erstellen und konfigurieren ein Einkaufsgruppenstufenmodell, indem Sie:
 
 Es wird nur ein Modell unterstützt. Um das optimale Modell zu planen, wenden Sie sich an Ihre Marketing- und Vertriebsteams, bevor Sie es in Journey Optimizer B2B Edition erstellen und veröffentlichen.<!-- Initially, only one stage model can be created, but future releases will support multiple stage models, allowing users to select which model to use in a journey. -->
 
-Wenn Sie das Einkaufsgruppenstufenmodell erstellen, befindet es sich automatisch im Status _Entwurf_ und kann nicht gelöscht oder umbenannt werden. Er verbleibt in diesem Status, wenn Sie die Phasen definieren und den Übergangsfluss zwischen den Phasen konfigurieren. Wenn sich das Modell im Status Veröffentlicht _Live_ befindet, kann es nicht geändert werden.
+Wenn Sie das Einkaufsgruppen-Staging-Modell erstellen, befindet es sich automatisch im Status _Entwurf_ und kann nicht gelöscht oder umbenannt werden. Er verbleibt in diesem Status, wenn Sie die Phasen definieren und den Übergangsfluss zwischen den Phasen konfigurieren. Wenn sich das Modell im Status Veröffentlicht (_Live_) befindet, kann es nicht geändert werden.
 
 ### Modell erstellen
 
-1. Navigieren Sie in der linken Navigation zu **[!UICONTROL Konten]** > **[!UICONTROL Einkaufsgruppen]**.
+1. Gehen Sie im linken Navigationsbereich zu **[!UICONTROL Konten]** > **[!UICONTROL Einkaufsgruppen]**.
 
-1. Wählen Sie auf der Seite Einkaufsgruppen die Registerkarte **[!UICONTROL Phasen]** aus.
+1. Wählen Sie auf der Seite „Einkaufsgruppen“ die Registerkarte **[!UICONTROL Schritte]** aus.
 
-   ![Registerkarte „Stadien“](assets/stages-tab-none.png){width="800" zoomable="yes"}
+   ![Registerkarte „Phasen“](assets/stages-tab-none.png){width="800" zoomable="yes"}
 
-   Diese _[!UICONTROL Schritte]_ befindet sich in einem _leeren_ Status, bis Sie das Modell erstellen.
+   Diese Registerkarte _[!UICONTROL Schritte]_ befindet sich in einem _leeren_ Status, bis Sie das Modell erstellen.
 
-1. Klicken Sie **[!UICONTROL Modell erstellen]** in der Mitte der Seite.
+1. Klicken Sie in der Mitte der Seite auf **[!UICONTROL Modell erstellen]**.
 
-1. Geben Sie im Dialogfeld „Name **[!UICONTROL (]**) und &quot;**[!UICONTROL &quot; (optional]** für das Modell ein.
+1. Geben Sie im Dialogfeld den **[!UICONTROL Namen]** (erforderlich) und die **[!UICONTROL Beschreibung]** (optional) für das Modell ein.
 
-   ![Fügen Sie den Namen und die Beschreibung für das Modell hinzu](assets/stages-create-model-dialog.png){width="700" zoomable="yes"}
+   ![Namen und Beschreibung für das Modell hinzufügen](assets/stages-create-model-dialog.png){width="700" zoomable="yes"}
 
-   Wenn Sie in _[!UICONTROL Dialogfeld auf]_&#x200B;_[!UICONTROL Abbrechen“ klicken, kehren Sie in einem_ leeren _zur Registerkarte]_ Phasen“ zurück.
+   Wenn Sie in diesem Dialogfeld auf _[!UICONTROL Abbrechen]_ klicken, kehren Sie zur Registerkarte _[!UICONTROL Schritte]_ in einem _leeren_ Status zurück.
 
 1. Klicken Sie auf **[!UICONTROL Erstellen]**.
 
@@ -77,17 +77,17 @@ Wenn Sie das Einkaufsgruppenstufenmodell erstellen, befindet es sich automatisch
 
 Nachdem Sie das Modell erstellt haben, wird es im Arbeitsbereich geöffnet, und Sie werden aufgefordert, die Stadien für das Modell zu erstellen.
 
-1. Klicken Sie **[!UICONTROL Stadien bearbeiten]**.
+1. Klicken Sie auf **[!UICONTROL Stadien bearbeiten]**.
 
-   ![Fügen Sie dem leeren Modell Stadien hinzu](assets/stages-model-empty.png){width="700" zoomable="yes"}
+   ![Stadien zum leeren Modell hinzufügen](assets/stages-model-empty.png){width="700" zoomable="yes"}
 
-1. Definieren Sie den ersten Schritt, indem Sie **[!UICONTROL Name]** (erforderlich) und **[!UICONTROL Beschreibung]** (optional) eingeben.
+1. Definieren Sie den ersten Schritt, indem Sie **[!UICONTROL Namen]** (erforderlich) und **[!UICONTROL Beschreibung]** (optional) eingeben.
 
-   ![Fügen Sie den Namen und die Beschreibung für das erste Stadium hinzu](assets/stages-model-stage-1.png){width="700" zoomable="yes"}
+   ![Namen und Beschreibung für das erste Stadium hinzufügen](assets/stages-model-stage-1.png){width="700" zoomable="yes"}
 
    Die Stadien müssen nicht in einer bestimmten Reihenfolge hinzugefügt werden, aber es bestimmt, wie die Stadien auf der Seite mit den Modelldetails aufgeführt werden. Beim Definieren der Übergangsregeln bestimmen Sie die Einstiegsphase und den Fluss zwischen den Phasen.
 
-1. Klicken Sie **[!UICONTROL Phase hinzufügen]** und wiederholen Sie Schritt 2, um einen weiteren Schritt zu definieren.
+1. Klicken Sie auf **[!UICONTROL Schritt hinzufügen]** und wiederholen Sie Schritt 2, um einen weiteren Schritt zu definieren.
 
    Wiederholen Sie diesen Schritt, bis Sie die für das Modell erforderlichen Schritte festgelegt haben.
 
@@ -101,35 +101,35 @@ Nachdem Sie das Modell erstellt haben, wird es im Arbeitsbereich geöffnet, und 
 
 ### Konfigurieren des Workflows und der Übergangsregeln
 
-Nachdem Sie die Stadien gespeichert haben, kehren Sie zum Modellarbeitsbereich zurück. Die Spalte _[!UICONTROL Zulässiger Transit an]_ ist leer. Dies bedeutet, dass die Übergangsregeln für die Modellphasen noch nicht definiert sind.
+Nachdem Sie die Stadien gespeichert haben, kehren Sie zum Modellarbeitsbereich zurück. Die Spalte _[!UICONTROL Zulässige Übertragung nach]_ ist leer. Dies bedeutet, dass die Übergangsregeln für die Modellphasen noch nicht definiert sind.
 
 ![Übergangsregeln sind noch nicht definiert](assets/stages-model-stages-empty-rules.png){width="700" zoomable="yes"}
 
 Übergangsregeln bestimmen, wie eine Einkaufsgruppe von einem Stadium zu einem anderen wechseln kann. Sie kann beispielsweise von einer Einstiegsphase in eine Mittelphase und von einer Mittelphase in verschiedene andere Phasen übergehen. Eine Einstiegsphase ist eine Anfangsphase, in die eine Einkaufsgruppe aus einem leeren Status eintreten kann. Zielphasen werden als Erfolgs- oder Fehlerphasen klassifiziert.
 
-1. Klicken **[!UICONTROL oben]** auf „Übergangsregeln bearbeiten“.
+1. Klicken Sie oben rechts auf **[!UICONTROL Übergangsregeln bearbeiten]**.
 
-   Diese Aktion öffnet das _[!UICONTROL Stufenregeln bearbeiten]_ Dialogfeld, in dem Sie die Logik für den Fluss definieren.
+   Diese Aktion öffnet das Dialogfeld _[!UICONTROL Stufenregeln bearbeiten]_, in dem Sie die Logik für den Fluss definieren.
 
-   Wenn Sie die Optionen festlegen, gibt es einige integrierte Leitplanken und Messaging, mit denen Sie vermeiden können, dass im Fluss Logikfehler auftreten. Sie können auf _[!UICONTROL Abbrechen]_ klicken, um das Dialogfeld zu schließen und zur Registerkarte _[!UICONTROL Phasen]_ ohne Änderungen zurückzukehren.
+   Wenn Sie die Optionen festlegen, gibt es einige integrierte Leitplanken und Messaging, mit denen Sie vermeiden können, dass im Fluss Logikfehler auftreten. Sie können auf _[!UICONTROL Abbrechen]_ klicken, um das Dialogfeld zu schließen und ohne Änderungen zur Registerkarte _[!UICONTROL Schritte]_ zurückzukehren.
 
-1. Definieren _[!UICONTROL im Abschnitt „Phase]_&quot; die Anfangs- und Endphasen für den Fluss:
+1. Bestimmen Sie im Abschnitt _[!UICONTROL Select-Phase]_ die Anfangs- und Endphase des Flusses:
 
    * **[!UICONTROL Einstiegspunkt-Phase]** (erforderlich) - Bestimmen Sie eine oder mehrere Einstiegsphasen für die Einkaufsgruppen-Opportunity.
 
-   * **[!UICONTROL Erfolgsstufe]** (erforderlich) - Bestimmt den Schritt, der anzeigt, dass die Einkaufsgruppenchance erfolgreich ist (Ziel).
+   * **[!UICONTROL Erfolgsstufe]** (erforderlich) - Bestimmt das Stadium, das anzeigt, dass die Kaufgruppenchance erfolgreich ist (Ziel).
 
-   * **[!UICONTROL Fehlerstufe]** (optional) - Bestimmen Sie eine oder mehrere Phasen, die anzeigen, dass die Kaufgruppenchance einen Fehlerpunkt (Ziel) erreicht hat.
+   * **[!UICONTROL Fehlerphase]** (optional) - Bestimmen Sie eine oder mehrere Phasen, die anzeigen, dass die Kaufgruppen-Opportunity einen Fehlerpunkt (Ziel) erreicht hat.
 
-   ![Konfigurieren Sie die Einstiegspunktphasen und eine optionale Fehlerphase](./assets/stages-model-edit-stage-rules.png){width="700" zoomable="yes"}
+   ![Konfigurieren der Einstiegspunktphasen und einer optionalen Fehlerphase](./assets/stages-model-edit-stage-rules.png){width="700" zoomable="yes"}
 
 1. Definieren Sie für jede Nicht-Ziel-Phase eine oder mehrere Phasen, die im Fluss (Übergang) als Nächstes kommen.
 
-   Für alle Nicht-Zielphasen muss mindestens eine Phase **[!UICONTROL Zulässiger Transit zu]** ausgewählt sein. Andernfalls ist die Modelllogik nicht gültig und Konten können in diesem Stadium bleiben, ohne dass ein Fortschritt zu Erfolg oder Misserfolg möglich ist.
+   Für alle Nicht-Ziel-Stadien muss mindestens ein **[!UICONTROL Zulässiger Transit zu]** Stadium ausgewählt sein. Andernfalls ist die Modelllogik nicht gültig und Konten können in diesem Stadium bleiben, ohne dass ein Fortschritt zu Erfolg oder Misserfolg möglich ist.
 
-   ![Konfigurieren von Übergängen zwischen Nicht-Ziel-Stadien](./assets/stages-model-edit-stage-rules-transitons.png){width="700" zoomable="yes"}
+   ![Übergänge zwischen Nicht-Ziel-Stadien konfigurieren](./assets/stages-model-edit-stage-rules-transitons.png){width="700" zoomable="yes"}
 
-   Sie können optional eine Transition aus einer Fehlerphase angeben. Definieren Sie beispielsweise eine Phase mit dem Namen _Keine Antwort_ als Fehlerphase. Bestimmen Sie jedoch auch eine Phase mit dem Namen _Resurgence_ als möglichen Übergang, um Fälle zu identifizieren, in denen ein inaktives Konto reaktiviert wird.
+   Sie können optional eine Transition aus einer Fehlerphase angeben. Definieren Sie beispielsweise eine Phase mit dem Namen _Keine Antwort_ als Fehlerphase. Bestimmen Sie jedoch auch eine Phase mit dem Namen _Wiederaufnahme_ als möglichen Übergang, um Fälle zu identifizieren, in denen ein inaktives Konto reaktiviert wird.
 
 1. Klicken Sie auf **[!UICONTROL Speichern]**.
 
@@ -138,33 +138,33 @@ Nachdem Sie die Stadien gespeichert haben, kehren Sie zum Modellarbeitsbereich z
 | Spalte | Beschreibung |
 | ------ | ---------- |
 | **[!UICONTROL Name des Stadiums]** | Name der Phase. Klicken Sie auf das Informationssymbol, um die Beschreibung für die Phase anzuzeigen. |
-| **[!UICONTROL Transit zugelassen für]** | Listet die Stadien auf, die für eine _Verschieben nach_-Aktion im Modell gültig sind. |
+| **[!UICONTROL Transit zugelassen für]** | Listet die Stadien auf, die für eine _Aktion zum Verschieben nach_ im Modell gültig sind. |
 | **[!UICONTROL Einstiegspunkt-Stadium]** | Gibt an, ob die Phase als Einstiegspunktphase gültig ist ([!UICONTROL Ja] oder [!UICONTROL Nein]). |
-| **[!UICONTROL Ziel]** | Gibt an, ob die Phase als Zielphase gekennzeichnet ist ([!UICONTROL Erfolg] oder [!UICONTROL Fehler]). |
+| **[!UICONTROL Ziel]** | Gibt an, ob die Phase als Zielphase ([!UICONTROL Erfolg] oder [!UICONTROL Fehler]) gekennzeichnet ist. |
 
 ![Für ein Entwurfsmodell definierte Stadien- und Übergangsregeln](assets/stages-model-draft-details.png){width="700" zoomable="yes"}
 
 ## Bearbeiten eines Entwurfsmodells
 
-Solange das Modell der kaufenden Gruppenphasen im Status _Entwurf_ bleibt, können Sie die Stadien und Übergangsregeln bearbeiten.
+Solange das Modell der kaufenden Gruppenphasen in einem _Entwurfsstatus_ bleibt, können Sie die Stadien und Übergangsregeln bearbeiten.
 
-_Anzeigen des Entwurfsmodells :_
+_So zeigen Sie das Entwurfsmodell an :_
 
-1. Navigieren Sie in der linken Navigation zu **[!UICONTROL Konten]** > **[!UICONTROL Einkaufsgruppen]**.
+1. Gehen Sie im linken Navigationsbereich zu **[!UICONTROL Konten]** > **[!UICONTROL Einkaufsgruppen]**.
 
-1. Wählen Sie auf _Seite_ die Registerkarte **[!UICONTROL Phasen]** aus.
+1. Wählen Sie auf der Seite _Einkaufsgruppen_ die Registerkarte **[!UICONTROL Phasen]** aus.
 
 1. Klicken Sie auf den Modellnamen, um die Modelldetails zu öffnen.
 
 ### Stadien im Modell ändern
 
-1. Klicken Sie **[!UICONTROL Stadien bearbeiten]**.
+1. Klicken Sie auf **[!UICONTROL Stadien bearbeiten]**.
 
    Im Dialogfeld _[!UICONTROL Stadien bearbeiten]_ können Sie neue Stadien hinzufügen oder den Namen und die Beschreibung für vorhandene Stadien ändern.
 
-   * Ändern Sie **[!UICONTROL Name]** oder **[!UICONTROL Beschreibung]** eines beliebigen Schritts nach Bedarf.
+   * Ändern Sie den **[!UICONTROL Namen]** oder die **[!UICONTROL Beschreibung]** eines beliebigen Schritts nach Bedarf.
 
-   * Scrollen Sie nach unten und klicken Sie auf **[!UICONTROL Phase hinzufügen]**, um bei Bedarf einen neuen Schritt für das Modell zu definieren.
+   * Scrollen Sie nach unten und klicken Sie auf **[!UICONTROL Phase hinzufügen]**, um bei Bedarf eine neue Phase für das Modell zu definieren.
 
 1. Wenn Sie mit den von Ihnen definierten Phasen zufrieden sind, klicken Sie auf **[!UICONTROL Speichern]**.
 
@@ -172,11 +172,11 @@ _Anzeigen des Entwurfsmodells :_
 
 ### Übergangsregeln für das Modell bearbeiten
 
-1. Klicken Sie **[!UICONTROL Übergangsregeln bearbeiten]**.
+1. Klicken Sie auf **[!UICONTROL Übergangsregeln bearbeiten]**.
 
-1. Ändern Sie _Dialogfeld &quot;_ bearbeiten“ die Flussoptionen nach Bedarf.
+1. Ändern Sie im Dialogfeld _Stufenregeln bearbeiten_ die Flussoptionen nach Bedarf.
 
-   Weitere [&#x200B; zu diesen Optionen und deren Auswirkungen auf den Modellfluss finden &#x200B;](#configure-the-workflow-and-transition-rules) unter „Konfigurieren des Workflows und der Übergangsregeln“.
+   Weitere Informationen zu diesen Optionen und deren Auswirkungen auf den Modellfluss finden Sie unter [Konfigurieren des Workflows und der Übergangsregeln](#configure-the-workflow-and-transition-rules).
 
 1. Wenn Sie mit den definierten Übergangsregeln zufrieden sind, klicken Sie auf **[!UICONTROL Speichern]**.
 
@@ -184,11 +184,11 @@ _Anzeigen des Entwurfsmodells :_
 
 ## Veröffentlichen des Modells für Einkaufsgruppenstufen
 
-Wenn keine Validierungsfehler vorliegen, kann das Modell veröffentlicht werden. Wenn er veröffentlicht wird, wechselt er in einen _Live_-Status und kann verwendet werden, um den Kauf von Gruppenphasen in Account Journey voranzutreiben.
+Wenn keine Validierungsfehler vorliegen, kann das Modell veröffentlicht werden. Nach der Veröffentlichung wechselt er in den Status _Live_ und kann verwendet werden, um den Kauf von Gruppenphasen in Account Journey voranzutreiben.
 
 >[!IMPORTANT]
 >
->**Nachdem das Modell veröffentlicht wurde, kann es nicht mehr aktualisiert oder gelöscht werden.** Vergewissern Sie sich vor dem Veröffentlichen des Modells, dass Sie die richtigen Daten haben.
+>**Nach der Veröffentlichung des Modells kann es nicht mehr aktualisiert oder gelöscht werden.** Vergewissern Sie sich vor dem Veröffentlichen des Modells, dass Sie die richtigen Daten haben.
 
 1. Überprüfen Sie die definierten Stadien und Transitionen sorgfältig.
 
@@ -198,7 +198,7 @@ Wenn keine Validierungsfehler vorliegen, kann das Modell veröffentlicht werden.
 
 1. Klicken Sie im Bestätigungsdialogfeld auf **[!UICONTROL Veröffentlichen]**.
 
-   Wenn Sie zur Seite mit Modelldetails zurückkehren, wird das Modell als _[!UICONTROL Live]_ gekennzeichnet. Klicken Sie oben links auf _Zurück_-Pfeil, um zur Registerkarte _[!UICONTROL Phasen]_ zurückzukehren.
+   Mit der Rückkehr zur Seite mit Modelldetails wird das Modell als _[!UICONTROL Live]_ bezeichnet. Klicken Sie oben links auf den Pfeil _Zurück_, um zur Registerkarte _[!UICONTROL Schritte]_ zurückzukehren.
 
 ![Das veröffentlichte Modell](assets/stages-tab-model-live.png){width="700" zoomable="yes"}
 <!--
@@ -214,36 +214,36 @@ Status - Live, Draft. If a draft stage model is Published, then its status is up
 
 Sie können das Modell der Käufergruppenschritte löschen, wenn es sich im Status „Entwurf“ oder „veröffentlicht“ befindet. Falls es veröffentlicht (live) ist, können Sie es nur löschen, wenn es nicht mit einem Lösungsinteresse verbunden ist.
 
-1. Navigieren Sie in der linken Navigation zu **[!UICONTROL Konten]** > **[!UICONTROL Einkaufsgruppen]**.
+1. Gehen Sie im linken Navigationsbereich zu **[!UICONTROL Konten]** > **[!UICONTROL Einkaufsgruppen]**.
 
-1. Wählen Sie auf _Seite_ die Registerkarte **[!UICONTROL Phasen]** aus.
+1. Wählen Sie auf der Seite _Einkaufsgruppen_ die Registerkarte **[!UICONTROL Phasen]** aus.
 
-1. Klicken Sie auf das _Mehr_-Menüsymbol (**…**) Wählen Sie neben dem Modellnamen der Phasen die Option **[!UICONTROL Löschen]**.
+1. Klicken Sie auf das Menüsymbol _Mehr_ (**…**) Wählen Sie neben dem Modellnamen der Stadien **[!UICONTROL Löschen]**.
 
-   ![Kaufen von Gruppenphasen-Modell Mehr Menü](./assets/stages-model-list-more-menu.png){width="700"}
+   ![Modell für Gruppenphasen kaufen Mehr Menü](./assets/stages-model-list-more-menu.png){width="700"}
 
-1. Klicken Sie im Dialogfeld zur Bestätigung **[!UICONTROL Löschen]**.
+1. Klicken Sie im Dialogfeld zur Bestätigung auf **[!UICONTROL Löschen]**.
 
 ## Modell in Account-Journey verwenden
 
-Wenn sich das Modell der Kaufphase im Status _Live_ (veröffentlicht) befindet, fügen Sie das Modell zu den Lösungsinteressen hinzu, in denen Sie es zur Verfolgung des Kaufgruppenfortschritts verwenden möchten. In Ihren Account-Journey können Sie Aktionen einbeziehen, um Accounts in ein bestimmtes Stadium zu überführen und Stadienübergänge als hinzuzufügen, die bestimmen, wie Accounts das Journey durchlaufen.
+Wenn sich das Modell der Kaufphasen im Status _Live_ (veröffentlicht) befindet, fügen Sie das Modell zu den Lösungsinteressen hinzu, für die Sie es zur Verfolgung des Kaufgruppenfortschritts verwenden möchten. In Ihren Account-Journey können Sie Aktionen einbeziehen, um Accounts in ein bestimmtes Stadium zu überführen und Stadienübergänge als hinzuzufügen, die bestimmen, wie Accounts das Journey durchlaufen.
 
 ### Interessenverband der Lösung
 
-Öffnen Sie für jedes vorhandene Lösungsinteresse, dem Sie das Modell der Einkaufsgruppenstufen zuordnen möchten, die Lösungsinteressendetails und fügen Sie das Modell hinzu. Sie können das Modell auch zu den Eigenschaften hinzufügen, wenn Sie [Interesse an einer Lösung erstellen](./solution-interests.md#create-a-solution-interest).
+Öffnen Sie für jedes vorhandene Lösungsinteresse, dem Sie das Modell der Einkaufsgruppenstufen zuordnen möchten, die Lösungsinteressendetails und fügen Sie das Modell hinzu. Sie können das Modell auch zu den Eigenschaften hinzufügen, wenn Sie [eine Interessenslösung erstellen](./solution-interests.md#create-a-solution-interest).
 
-1. Wählen Sie die Registerkarte _[!UICONTROL Lösungsinteresse]_ aus.
+1. Select die Registerkarte _[!UICONTROL Lösungsinteresse]_.
 
 1. Verwenden Sie eine der folgenden Methoden, um die Eigenschaften für die Projektmappe zu öffnen, die Sie bearbeiten möchten:
 
    * Klicken Sie auf den Namen des Lösungsinteresses.
-   * Klicken Sie auf die Auslassungspunkte (**…**) und wählen Sie &quot;**[!UICONTROL &quot;]**.
+   * Klicken Sie auf die Auslassungszeichen (**…**). daneben und wählen Sie **[!UICONTROL Bearbeiten]**.
 
-   ![Menü „Lösungsinteresse mehr“](assets/solution-interests-more-menu.png){width="500" zoomable="no"}
+   ![Menü „Weitere Informationen zur Lösung“](assets/solution-interests-more-menu.png){width="500" zoomable="no"}
 
-1. Wählen Sie das **[!UICONTROL Modell „Gruppenphase kaufen]**, um die Progression für den Gruppenschritt des Kaufs zu verwenden (optional).
+1. Select das **[!UICONTROL Modell für den Gruppeneinkauf]**, um den Fortschritt für den Gruppeneinkauf zu verwenden (optional).
 
-   ![Wählen Sie das Stadienmodell der Einkaufsgruppen für die gewünschte Lösung aus](assets/solution-interest-edit-buying-group-stages-model.png){width="700" zoomable="yes"}
+   ![Select: Das Stadienmodell der Einkaufsgruppen für die jeweilige Lösung](assets/solution-interest-edit-buying-group-stages-model.png){width="700" zoomable="yes"}
 
 1. Ändern Sie bei Bedarf die Einstellung **[!UICONTROL Vorhandene Einkaufsgruppen aktualisieren]**.
 
@@ -253,7 +253,7 @@ Wenn sich das Modell der Kaufphase im Status _Live_ (veröffentlicht) befindet, 
 
 ### Pfade aufteilen
 
-Mit einem [Split-Pfadknoten](../journeys/split-merge-paths-nodes.md#split-paths) können Sie nach Kaufgruppenschritten auf Konto- oder Personenebene filtern. Fügen Sie beispielsweise eine Einkaufsgruppenstufe als Pfadbedingung hinzu, wenn Sie Pfade durch ein gekauftes Gruppenmitglied aufteilen.
+Mit einem [geteilten Pfadknoten](../journeys/split-merge-paths-nodes.md#split-paths) können Sie nach Gruppen-Kaufphasen auf Konto- oder Personenebene filtern. Fügen Sie beispielsweise eine Einkaufsgruppenstufe als Pfadbedingung hinzu, wenn Sie Pfade durch ein gekauftes Gruppenmitglied aufteilen.
 
 >[!BEGINTABS]
 
@@ -263,9 +263,9 @@ Mit einem [Split-Pfadknoten](../journeys/split-merge-paths-nodes.md#split-paths)
 
 1. Klicken Sie auf das Pluszeichen ( **+** ) auf einem Pfad und wählen Sie **[!UICONTROL Pfade aufteilen]**.
 
-   ![Journey-Knoten hinzufügen - Aufspaltungspfade](../journeys/assets/add-node-split.png){width="300"}
+   ![Journey-Knoten hinzufügen - Pfade aufteilen](../journeys/assets/add-node-split.png){width="300"}
 
-1. Wählen Sie in den Knoteneigenschaften auf der rechten Seite **[!UICONTROL Konten]** für die Aufspaltung aus.
+1. Wählen Sie in den Knoteneigenschaften rechts **[!UICONTROL Konten]** für die Aufspaltung aus.
 
 1. Um eine Bedingung zu definieren, die für _[!UICONTROL Pfad 1]_ gilt, klicken Sie auf **[!UICONTROL Bedingung anwenden]**.
 
@@ -273,33 +273,33 @@ Mit einem [Split-Pfadknoten](../journeys/split-merge-paths-nodes.md#split-paths)
 
 1. Um den Aufspaltungspfad zu definieren, fügen Sie den Filter Einkaufsgruppe im Bedingungseditor hinzu.
 
-   * Erweitern Sie auf der linken Seite unten **[!UICONTROL Sonderfilter]** und ziehen Sie das Attribut **[!UICONTROL Hat Einkaufsgruppe]** in den Filterarbeitsbereich.
+   * Erweitern Sie links unten die **[!UICONTROL Sonderfilter]** und ziehen Sie das Attribut **[!UICONTROL Hat Einkaufsgruppe]** in den Filterarbeitsbereich.
 
-   * Legen Sie **[!UICONTROL Interesse an der Lösung]** auf einen Wert fest, der mit dem Modell der Einkaufsgruppenstufen verknüpft ist.
+   * Legen Sie die **[!UICONTROL Interessenslösung]** auf einen Wert fest, der mit dem Kaufgruppen-Stadienmodell verknüpft ist.
 
-   * Klicken Sie **[!UICONTROL Begrenzung hinzufügen]** und wählen Sie **[!UICONTROL Gruppenphase kaufen]**.
+   * Klicken Sie auf **[!UICONTROL Begrenzung hinzufügen]** und wählen Sie **[!UICONTROL Gruppenphase kaufen]**.
 
-     ![Pfadknoten aufteilen - Filterlogik für Bedingungen](./assets/stages-split-condition-buying-group-stage.png){width="700" zoomable="yes"}
+     ![Pfadknoten aufteilen - Bedingungsfilterlogik](./assets/stages-split-condition-buying-group-stage.png){width="700" zoomable="yes"}
 
    * Klicken Sie auf **[!UICONTROL Fertig]**.
 
    Der Aufspaltungspfad wird in den Knoteneigenschaften auf der rechten Seite definiert.
 
-   ![Journey-Knoteneigenschaften aufteilen](./assets/stages-split-node-account-properties.png){width="600" zoomable="yes"}
+   ![Knoteneigenschaften von aufgeteilten Journey](./assets/stages-split-node-account-properties.png){width="600" zoomable="yes"}
 
 1. Fahren Sie mit dem Definieren anderer Pfade für den Aufspaltungsknoten fort und speichern Sie die Journey.
 
->[!TAB Personen-Ebene]
+>[!TAB Personenebene]
 
 1. Öffnen Sie die Konto-Journey im Editor.
 
 1. Klicken Sie auf das Pluszeichen ( **+** ) auf einem Pfad und wählen Sie **[!UICONTROL Pfade aufteilen]**.
 
-   ![Journey-Knoten hinzufügen - Aufspaltungspfade](../journeys/assets/add-node-split.png){width="300"}
+   ![Journey-Knoten hinzufügen - Pfade aufteilen](../journeys/assets/add-node-split.png){width="300"}
 
-1. Wählen Sie in den Knoteneigenschaften auf der rechten Seite **[!UICONTROL Personen]** für die Teilung aus.
+1. Wählen Sie in den Knoteneigenschaften auf der rechten Seite **[!UICONTROL Personen]** für die Aufspaltung aus.
 
-   Belassen Sie den Standardwert für _[!UICONTROL Attribut für Bedingungen]_ auf **[!UICONTROL Nur Personenattribute]**.
+   Behalten Sie als Standard für das _[!UICONTROL Attribut, das für Bedingungen verwendet wird]_, nur **[!UICONTROL Personenattribute bei]**.
 
 1. Um eine Bedingung zu definieren, die für _[!UICONTROL Pfad 1]_ gilt, klicken Sie auf **[!UICONTROL Bedingung anwenden]**.
 
@@ -307,19 +307,19 @@ Mit einem [Split-Pfadknoten](../journeys/split-merge-paths-nodes.md#split-paths)
 
 1. Um den Aufspaltungspfad zu definieren, fügen Sie den Filter Einkaufsgruppe im Bedingungseditor hinzu.
 
-   * Erweitern Sie auf der linken Seite unten **[!UICONTROL Sonderfilter]** und ziehen Sie das **[!UICONTROL Mitglied der Kaufgruppe]** auf den Filterarbeitsbereich.
+   * Erweitern Sie links unten die **[!UICONTROL Sonderfilter]** und ziehen Sie das Attribut **[!UICONTROL Mitglied der Einkaufsgruppe]** in den Filterarbeitsbereich.
 
-   * Legen Sie **[!UICONTROL Interesse an der Lösung]** auf einen Wert fest, der mit dem Modell der Einkaufsgruppenstufen verknüpft ist.
+   * Legen Sie die **[!UICONTROL Interessenslösung]** auf einen Wert fest, der mit dem Kaufgruppen-Stadienmodell verknüpft ist.
 
-   * Klicken Sie **[!UICONTROL Begrenzung hinzufügen]** und wählen Sie **[!UICONTROL Gruppenphase kaufen]**.
+   * Klicken Sie auf **[!UICONTROL Begrenzung hinzufügen]** und wählen Sie **[!UICONTROL Gruppenphase kaufen]**.
 
-     ![Pfadknoten aufteilen - Filterlogik für Bedingungen](./assets/stages-split-condition-member-of-buying-group.png){width="700" zoomable="yes"}
+     ![Pfadknoten aufteilen - Bedingungsfilterlogik](./assets/stages-split-condition-member-of-buying-group.png){width="700" zoomable="yes"}
 
    * Klicken Sie auf **[!UICONTROL Fertig]**.
 
    Der Aufspaltungspfad wird in den Knoteneigenschaften auf der rechten Seite definiert.
 
-   ![Journey-Knoten - Überwachen von Ereignissen auf Konto](./assets/stages-split-node-people-properties.png){width="600" zoomable="yes"}
+   ![Journey-Knoten - Überwachen von Ereignissen im Konto](./assets/stages-split-node-people-properties.png){width="600" zoomable="yes"}
 
 1. Fahren Sie mit dem Definieren anderer Pfade für den Aufspaltungsknoten fort und speichern Sie die Journey.
 
@@ -327,7 +327,7 @@ Mit einem [Split-Pfadknoten](../journeys/split-merge-paths-nodes.md#split-paths)
 
 ### Aktion für Einkaufsgruppen-Staging-Konto aktualisieren
 
-Mit einem [Kontoaktionsknoten](../journeys/action-nodes.md#add-an-account-based-action) können Sie die Phase der Einkaufsgruppe aktualisieren. Die Definition dieses Knotens umfasst die Auswahl des Lösungsinteresses und die Definition der neuen Phase für die Einkaufsgruppe.
+Mithilfe eines [Kontoaktionsknotens](../journeys/action-nodes.md#add-an-account-based-action) können Sie das Kaufgruppenstadium aktualisieren. Die Definition dieses Knotens umfasst die Auswahl des Lösungsinteresses und die Definition der neuen Phase für die Einkaufsgruppe.
 
 >[!NOTE]
 >
@@ -335,23 +335,23 @@ Mit einem [Kontoaktionsknoten](../journeys/action-nodes.md#add-an-account-based-
 
 1. Öffnen Sie die Konto-Journey im Editor.
 
-1. Klicken Sie auf das Pluszeichen ( **+** ) auf einem Pfad und wählen Sie **[!UICONTROL Aktion ausführen]**.
+1. Klicken Sie auf das Pluszeichen ( **+** ) in einem Pfad und wählen Sie **[!UICONTROL Aktion durchführen]**.
 
-   ![Journey-Knoten hinzufügen - eine Aktion ausführen](../journeys/assets/add-node-action.png){width="400"}
+   ![Journey-Knoten hinzufügen - Aktion durchführen](../journeys/assets/add-node-action.png){width="400"}
 
-1. Wählen Sie in den Knoteneigenschaften auf der rechten Seite **[!UICONTROL Konten]** für die Aktion aus.
+1. Wählen Sie rechts in den Knoteneigenschaften **[!UICONTROL Konten]** für die Aktion aus.
 
 1. Um die Phase der Einkaufsgruppe zu aktualisieren, definieren Sie die Aktion.
 
-   * Wählen Sie **[!UICONTROL Aktion für Konten]** die Option **[!UICONTROL Einkaufsgruppenstufe aktualisieren]**.
+   * Für **[!UICONTROL Aktion auf Konten]** wählen Sie **[!UICONTROL Einkaufsgruppenstufe aktualisieren]**.
 
-   * Wählen **[!UICONTROL unter „Interesse an Lösung]**&quot; eine Option aus, die mit dem Modell der Einkaufsgruppenstufen verknüpft ist.
+   * Wählen Sie für **[!UICONTROL Interesse an Select-Lösungen]** eine Option aus, die mit dem Kaufgruppen-Staging-Modell verknüpft ist.
 
-   * Wählen **[!UICONTROL unter „Neues]**&quot; das Stadium aus, in das das Konto übergegangen werden soll.
+   * Wählen Sie für **[!UICONTROL Neues Stadium]** das Stadium aus, zu dem das Konto gewechselt werden soll.
 
    Die Aktion wird in den Knoteneigenschaften auf der rechten Seite definiert.
 
-   ![Journey-Knoten - Aktion für ein Konto durchführen](./assets/stages-take-action-node-update-buying-group-stage.png){width="600" zoomable="yes"}
+   ![Journey-Knoten - Aktion für ein Konto ausführen](./assets/stages-take-action-node-update-buying-group-stage.png){width="600" zoomable="yes"}
 
 1. Nehmen Sie weitere Änderungen vor und speichern Sie die Journey.
 
@@ -361,30 +361,30 @@ Verwenden Sie den Eintritt einer Kaufgruppen-Stadienänderung, um das Konto mit 
 
 1. Öffnen Sie die Konto-Journey im Editor.
 
-1. Klicken Sie auf das Pluszeichen ( **+** ) in einem Pfad und wählen Sie **[!UICONTROL Auf ein Ereignis überwachen]**.
+1. Klicken Sie auf das Pluszeichen ( **+** ) in einem Pfad und wählen Sie **[!UICONTROL Auf ein Ereignis warten]**.
 
-   ![Journey-Knoten hinzufügen - auf ein Ereignis überwachen](../journeys/assets/add-node-event.png){width="400"}
+   ![Journey-Knoten hinzufügen - Ereignis überwachen](../journeys/assets/add-node-event.png){width="400"}
 
-1. Wählen Sie in den Knoteneigenschaften auf der rechten Seite **[!UICONTROL Ereignistyp]** Konten“ aus.
+1. Wählen Sie in den Knoteneigenschaften rechts **[!UICONTROL Konten]** für den Ereignistyp aus.
 
-1. Wählen **[!UICONTROL für &quot;]** auswählen“ die Option **[!UICONTROL Änderung in Einkaufsgruppenstufe]**.
+1. Für das Ereignis **[!UICONTROL Select-Konten]** wählen Sie **[!UICONTROL Änderung in der Einkaufsgruppenphase]**.
 
-1. Klicken Sie **[!UICONTROL Ereignis bearbeiten]** und definieren Sie Details für das Ereignis.
+1. Klicken Sie auf **[!UICONTROL Ereignis bearbeiten]** und definieren Sie Details für das Ereignis.
 
-   * Für **[!UICONTROL Lösungsinteresse]** müssen Sie die Bedingung für ein Lösungsinteresse abgleichen, das mit dem Kaufgruppen-Stufenmodell verknüpft ist.
+   * Für **[!UICONTROL Interesse an Lösung]** erfüllen Sie die Bedingung für ein Lösungsinteresse, das mit dem Modell für kaufende Gruppenstufen verknüpft ist.
 
-   * Klicken Sie **[!UICONTROL Begrenzung hinzufügen]** und wählen Sie die Änderung der Einkaufsgruppenphase aus, die Sie zum Auslösen des Ereignisses verwenden möchten.
+   * Klicken Sie auf **[!UICONTROL Begrenzung hinzufügen]** und wählen Sie die Änderung der Einkaufsgruppenphase aus, die Sie für das Auslösen des Ereignisses verwenden möchten.
 
-     ![Journey-Knoten - Überwachen von Ereignissen auf Konto](./assets/stages-event-node-edit-buying-group-stage-change.png){width="700" zoomable="yes"}
+     ![Journey-Knoten - Überwachen von Ereignissen im Konto](./assets/stages-event-node-edit-buying-group-stage-change.png){width="700" zoomable="yes"}
 
    * Klicken Sie auf **[!UICONTROL Fertig]**.
 
    Das Ereignis wird in den Knoteneigenschaften auf der rechten Seite definiert.
 
-   ![Journey-Knoten - Überwachen von Ereignissen auf Konto](./assets/stages-event-node-stage-change-properties.png){width="700" zoomable="yes"}
+   ![Journey-Knoten - Überwachen von Ereignissen im Konto](./assets/stages-event-node-stage-change-properties.png){width="700" zoomable="yes"}
 
 1. Nehmen Sie weitere Änderungen vor und speichern Sie die Journey.
 
 ## Übersichtsvideo
 
->[!VIDEO](https://video.tv.adobe.com/v/3448703/?captions=ger&learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3509253/?learn=on)
