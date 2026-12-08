@@ -50,7 +50,7 @@ Verwenden Sie Aggregationsfunktionen, um mehrere Werte zu gruppieren, um einen e
 
 ### average {#average}
 
-Verwenden Sie die Funktion `average` , um das arithmetische Mittel aller ausgewählten Werte im Array zurückzugeben.
+Mit der Funktion `average` können Sie das arithmetische Mittel aller ausgewählten Werte im Array zurückgeben.
 
 +++Syntax
 
@@ -70,7 +70,7 @@ Durch den folgenden Vorgang wird der Durchschnittspreis aller Bestellungen zurü
 
 ### count {#count}
 
-Verwenden Sie die Funktion `count` , um die Anzahl der Elemente innerhalb des angegebenen Arrays zurückzugeben.
+Verwenden Sie die Funktion `count`, um die Anzahl der Elemente innerhalb des angegebenen Arrays zurückzugeben.
 
 +++Syntax
 
@@ -90,7 +90,7 @@ Durch den folgenden Vorgang wird die Anzahl der Bestellungen im Array zurückgeg
 
 ### max {#max}
 
-Verwenden Sie die Funktion `max` , um den größten der ausgewählten Werte im Array zurückzugeben.
+Verwenden Sie die Funktion `max`, um den größten der ausgewählten Werte im Array zurückzugeben.
 
 +++Syntax
 
@@ -110,7 +110,7 @@ Durch den folgenden Vorgang wird der höchste Preis aller Bestellungen zurückge
 
 ### min {#min}
 
-Verwenden Sie die Funktion `min` , um den kleinsten aller ausgewählten Werte im Array zurückzugeben.
+Verwenden Sie die Funktion `min`, um den kleinsten aller ausgewählten Werte im Array zurückzugeben.
 
 +++Syntax
 
@@ -130,7 +130,7 @@ Durch den folgenden Vorgang wird der niedrigste Preis aller Bestellungen zurück
 
 ### sum {#sum}
 
-Verwenden Sie die Funktion `sum` , um die Summe aller ausgewählten Werte im Array zurückzugeben.
+Mit der Funktion `sum` können Sie die Summe aller ausgewählten Werte im Array zurückgeben.
 
 +++Syntax
 
@@ -194,7 +194,7 @@ Die folgende Operation ermittelt das Produkt aus Bestand und Preis eines Produkt
 
 ### abziehen {#substract}
 
-Verwenden Sie die `-` (Subtraktion)-Funktion, um den Unterschied von zwei Argumentausdrücken zu finden.
+Verwenden Sie die Funktion `-` (Subtraktion), um den Unterschied von zwei Argumentausdrücken zu finden.
 
 +++Syntax
 
@@ -214,7 +214,7 @@ Die folgende Operation ermittelt den Preisunterschied zwischen zwei verschiedene
 
 ### Dividieren {#divide}
 
-Verwenden Sie die `/` (Division)-Funktion, um den Quotienten zweier Argumentausdrücke zu finden.
+Mit der Funktion `/` (Division) können Sie den Quotienten zweier Argumentausdrücke ermitteln.
 
 +++Syntax
 
@@ -278,7 +278,7 @@ Gibt 3 zurück.
 
 ### countWithNull {#count-with-null}
 
-Verwenden Sie die Funktion `countWithNull` , um alle Elemente einer Liste einschließlich Nullwerten zu zählen.
+Mit der Funktion `countWithNull` können Sie alle Elemente einer Liste einschließlich Nullwerten zählen.
 
 +++Syntax
 
@@ -298,7 +298,7 @@ Gibt 6 zurück.
 
 ### distinct {#distinct}
 
-Verwenden Sie die Funktion `distinct` , um Werte aus einem Array oder einer Liste abzurufen, aus denen doppelte Werte entfernt wurden.
+Mit der Funktion `distinct` können Sie Werte aus einem Array oder einer Liste abrufen, aus denen doppelte Werte entfernt wurden.
 
 +++Syntax
 
@@ -338,7 +338,7 @@ Gibt 3 zurück.
 
 ### head {#head}
 
-Verwenden Sie die Funktion `head` , um das erste Element in einem Array oder einer Liste zurückzugeben.
+Verwenden Sie die Funktion `head`, um das erste Element in einem Array oder einer Liste zurückzugeben.
 
 +++Syntax
 
@@ -384,7 +384,7 @@ Mit dem folgenden Vorgang werden die ersten fünf Bestellungen mit dem niedrigst
 
 ### in {#in}
 
-Verwenden Sie die Funktion `in` , um zu bestimmen, ob ein Element Mitglied eines Arrays oder einer Liste ist.
+Mit der Funktion `in` können Sie bestimmen, ob ein Element Mitglied eines Arrays oder einer Liste ist.
 
 +++Syntax
 
@@ -491,7 +491,7 @@ Mit dem folgenden Vorgang werden die letzten fünf Bestellungen mit dem höchste
 
 ### notIn {#notin}
 
-Verwenden Sie die Funktion `notIn` , um zu bestimmen, ob ein Element nicht Mitglied eines Arrays oder einer Liste ist.
+Mit der Funktion `notIn` können Sie bestimmen, ob ein Element nicht Mitglied eines Arrays oder einer Liste ist.
 
 >[!NOTE]
 >
@@ -515,7 +515,7 @@ Mit dem folgenden Vorgang werden Personen definiert, die nicht im März, Juni od
 
 ### subsetOf {#subset}
 
-Verwenden Sie die Funktion `subsetOf` , um zu bestimmen, ob ein bestimmtes Array (Array A) eine Teilmenge eines anderen Arrays (Array B) ist. Mit anderen Worten: ob alle Elemente in Array A Elemente von Array B sind.
+Verwenden Sie die Funktion `subsetOf`, um zu bestimmen, ob ein bestimmtes Array (Array A) eine Teilmenge eines anderen Arrays (Array B) ist. Mit anderen Worten: ob alle Elemente in Array A Elemente von Array B sind.
 
 +++Syntax
 
@@ -535,7 +535,7 @@ Mit dem folgenden Vorgang werden Personen definiert, die alle ihre Lieblingsstä
 
 ### supersetOf {#superset}
 
-Verwenden Sie die Funktion `supersetOf` , um zu bestimmen, ob ein bestimmtes Array (Array A) eine Obermenge eines anderen Arrays (Array B) ist. Mit anderen Worten: ob Array A alle Elemente in Array B enthält.
+Verwenden Sie die Funktion `supersetOf`, um zu bestimmen, ob ein bestimmtes Array (Array A) eine Obermenge eines anderen Arrays (Array B) ist. Mit anderen Worten: ob Array A alle Elemente in Array B enthält.
 
 +++Syntax
 
@@ -661,7 +661,7 @@ Die Funktion `addYears` passt ein bestimmtes Datum um eine angegebene Anzahl von
 
 ### age {#age}
 
-Verwenden Sie die `age`-Funktion, um das Alter zu einem bestimmten Datum abzurufen.
+Mit der Funktion `age` können Sie das Alter zu einem bestimmten Datum abrufen.
 
 +++Syntax
 
@@ -683,7 +683,7 @@ The following operation gets the value of the identity map for the key `example@
 
 ### pageInDays {#age-days}
 
-Die `ageInDays` berechnet die Anzahl der Tage zwischen dem angegebenen Datum und dem aktuellen Datum. Negative Werte werden für zukünftige Datumsangaben und positive Werte für vergangene Datumsangaben verwendet.
+Die Funktion `ageInDays` berechnet die Anzahl der Tage, die zwischen dem angegebenen Datum und dem aktuellen Datum vergangen sind. Negative Werte werden für zukünftige Datumsangaben und positive Werte für vergangene Datumsangaben verwendet.
 
 +++Syntax
 
@@ -702,7 +702,7 @@ currentDate = 2025-01-07T12:17:10.720122+05:30 (Asien/Kalkutta)
 
 ### ageInMonths {#age-months}
 
-Die `ageInMonths` berechnet die Anzahl der Monate zwischen dem angegebenen Datum und dem aktuellen Datum. Negative Werte werden für zukünftige Datumsangaben und positive Werte für vergangene Datumsangaben verwendet.
+Die Funktion `ageInMonths` berechnet die Anzahl der Monate zwischen dem angegebenen Datum und dem aktuellen Datum. Negative Werte werden für zukünftige Datumsangaben und positive Werte für vergangene Datumsangaben verwendet.
 
 +++Syntax
 
@@ -755,7 +755,7 @@ Die Funktion `convertZonedDateTime` wandelt eine Datums-/Uhrzeitangabe in eine b
 
 ### currentTimeInMillis {#current-time}
 
-Verwenden Sie die `currentTimeInMillis`-Funktion, um die aktuelle Zeit in Epochenmillisekunden abzurufen.
+Verwenden Sie die Funktion `currentTimeInMillis`, um die aktuelle Zeit in Epochenmillisekunden abzurufen.
 
 +++Syntax
 
@@ -777,7 +777,7 @@ The following operation gets all the keys for the map `identityMap`.
 
 ### dateDiff {#date-diff}
 
-Verwenden Sie die `dateDiff`-Funktion, um die Differenz zwischen zwei Daten als Anzahl von Tagen abzurufen.
+Mit der Funktion `dateDiff` können Sie die Differenz zwischen zwei Daten als Anzahl von Tagen abrufen.
 
 +++Syntax
 
@@ -816,7 +816,7 @@ Die Funktion `dayOfMonth` gibt die Zahl zurück, die dem Tag des Monats entspric
 
 ### Tag der Woche {#day-week}
 
-Verwenden Sie die Funktion `dayOfWeek` , um den Wochentag abzurufen.
+Verwenden Sie die Funktion `dayOfWeek`, um den Wochentag abzurufen.
 
 +++Syntax
 
@@ -838,7 +838,7 @@ The following operation gets all the values for the map `identityMap`.
 
 ### dayOfYear {#day-year}
 
-Verwenden Sie die `dayOfYear`-Funktion, um den Tag des Jahres abzurufen.
+Verwenden Sie die Funktion `dayOfYear` zum Abrufen des Tages des Jahres.
 
 +++Syntax
 
@@ -945,7 +945,7 @@ Die Funktion `extractSeconds` extrahiert die Sekundenkomponente aus einem bestim
 
 ### formatDate {#format-date}
 
-Verwenden Sie die `formatDate`-Funktion zum Formatieren eines Datums-/Uhrzeitwerts. Das Format muss ein gültiges Java-`DateTimeFormat` sein.
+Verwenden Sie die Funktion `formatDate`, um einen Datums-/Uhrzeitwert zu formatieren. Das Format muss ein gültiges Java-`DateTimeFormat`-Muster sein.
 
 +++Syntax
 
@@ -978,7 +978,7 @@ Einige Musterbuchstaben sehen möglicherweise ähnlich aus, stellen jedoch unter
 | Muster | Bedeutung | Beispiel (für `2023-12-31T10:15:30Z`) |
 |---------|---------|--------------------------------------|
 | `y` | Kalenderjahr (Standardjahr) | `2023` |
-| `Y` | Wochenbasiertes Jahr (ISO 8601). Sie kann sich an den Jahresgrenzen unterscheiden. | `2024` (31. Dezember 2023 fällt in die erste Woche des Jahres 2024) |
+| `Y` | Wochenbasiertes Jahr (ISO 8601). Sie kann sich an den Jahresgrenzen unterscheiden. | `2024` (31. Dezember 2023 fällt in die erste Woche von 2024) |
 | `M` | Monat des Jahres (1–12 oder Text wie `Jan`, `January`) | `12` oder `Dec` |
 | `m` | Minute der Stunde (0–59) | `15` |
 | `d` | Tag des Monats (1–31) | `31` |
@@ -986,7 +986,7 @@ Einige Musterbuchstaben sehen möglicherweise ähnlich aus, stellen jedoch unter
 
 #### Datum mit Unterstützung für Gebietsschemata formatieren {#format-date-locale}
 
-Sie können die `formatDate`-Funktion verwenden, um einen Datums-/Uhrzeitwert in die entsprechende sprachabhängige Darstellung zu formatieren, z. B. für ein gewünschtes Gebietsschema. Das Format muss ein gültiges Java-`DateTimeFormat` sein.
+Mit der Funktion `formatDate` können Sie einen Datums-/Uhrzeitwert in die entsprechende sprachabhängige Darstellung formatieren, z. B. für ein gewünschtes Gebietsschema. Das Format muss ein gültiges Java-`DateTimeFormat`-Muster sein.
 
 +++Syntax
 
@@ -1000,9 +1000,9 @@ Dabei ist die erste Zeichenfolge das Datumsattribut, der zweite Wert ist die Art
 >
 > Wenn ein Datumsmuster ungültig ist, wird das Datum auf das ISO-Standardformat zurückgesetzt.
 >
-> Sie können zur Datumsformatierung die Java-Funktionen verwenden, die in der [Oracle-Dokumentation zusammengefasst &#x200B;](https://docs.oracle.com/javase/8/docs/api/java/time/format/DateTimeFormatter.html).
+> Sie können zur Datumsformatierung die Java-Funktionen verwenden, die in der [Dokumentation zu Oracle](https://docs.oracle.com/javase/8/docs/api/java/time/format/DateTimeFormatter.html) zusammengefasst sind.
 >
-> Sie können Formatierungen und gültige Gebietsschemata verwenden, die in der [Dokumentation zu Oracle &#x200B;](https://docs.oracle.com/javase/8/docs/api/java/util/Locale.html) und [Unterstützte Gebietsschemata](https://www.oracle.com/java/technologies/javase/jdk11-suported-locales.html) zusammengefasst sind.
+> Sie können Formatierungen und gültige Gebietsschemata verwenden, die in der [Dokumentation zu Oracle](https://docs.oracle.com/javase/8/docs/api/java/util/Locale.html) und [Unterstützte Gebietsschemata](https://www.oracle.com/java/technologies/javase/jdk11-suported-locales.html) zusammengefasst sind.
 
 **Beispiel**
 
@@ -1050,7 +1050,7 @@ Die Funktion `diffInHours` gibt den Unterschied zwischen zwei Daten in Form von 
 
 ### diffInMinutes {#diff-minutes}
 
-Die `diffInMinutes` gibt die Differenz zwischen zwei Daten in Minuten zurück.
+Die Funktion `diffInMinutes` gibt die Differenz zwischen zwei Daten in Minuten zurück.
 
 +++Syntax
 
@@ -1084,7 +1084,7 @@ Die Funktion `diffInMonths` gibt den Unterschied zwischen zwei Daten in Form von
 
 ### setDays {#set-days}
 
-Verwenden Sie die `setDays` , um den Tag des Monats für die Datums-/Uhrzeitangabe festzulegen.
+Mit der Funktion `setDays` können Sie den Tag des Monats für die Datums-/Uhrzeitangabe festlegen.
 
 +++Syntax
 
@@ -1106,7 +1106,7 @@ The following operation gets all the values for the map `identityMap`.
 
 ### setHours {#set-hours}
 
-Legen Sie mit der `setHours` die Stunde der Datums-/Uhrzeitangabe fest.
+Mit der Funktion `setHours` legen Sie die Stunde der Datums-/Uhrzeitangabe fest.
 
 +++Syntax
 
@@ -1145,7 +1145,7 @@ Die Funktion `toDateTime` wandelt eine Zeichenfolge in ein Datum um. Bei einer u
 
 ### toUTC {#to-utc}
 
-Verwenden Sie die `toUTC`-Funktion, um eine Datums-/Uhrzeitangabe in UTC zu konvertieren.
+Verwenden Sie die Funktion `toUTC`, um eine Datums-/Uhrzeitangabe in UTC zu konvertieren.
 
 +++Syntax
 
@@ -1167,7 +1167,7 @@ The following operation gets all the values for the map `identityMap`.
 
 ### truncateToStartOfDay {#truncate-day}
 
-Verwenden Sie die `truncateToStartOfDay`, um eine bestimmte Datums-/Uhrzeitangabe zu ändern, indem Sie sie auf den Beginn des Tages mit der Zeit um 00:00 Uhr festlegen.
+Mit der Funktion `truncateToStartOfDay` können Sie eine bestimmte Datums-/Uhrzeitangabe ändern, indem Sie sie auf den Beginn des Tages mit der Zeit um 00:00 Uhr festlegen.
 
 +++Syntax
 
@@ -1184,7 +1184,7 @@ Verwenden Sie die `truncateToStartOfDay`, um eine bestimmte Datums-/Uhrzeitangab
 
 ### truncateToStartOfQuarter {#truncate-quarter}
 
-Verwenden Sie die Funktion `truncateToStartOfQuarter` , um eine Datums-/Uhrzeitangabe auf den ersten Tag des Quartals (z. B. 1. Januar, 1. April, 1. Juli, 1. Oktober) um 0:00 Uhr zu kürzen.
+Verwenden Sie die Funktion `truncateToStartOfQuarter`, um eine Datums-/Uhrzeitangabe auf den ersten Tag des Quartals (z. B. 1. Januar, 1. April, 1. Juli, 1. Oktober) um 0:00 Uhr zu kürzen.
 
 +++Syntax
 
@@ -1201,7 +1201,7 @@ Verwenden Sie die Funktion `truncateToStartOfQuarter` , um eine Datums-/Uhrzeita
 
 ### truncateToStartOfWeek {#truncate-week}
 
-Die `truncateToStartOfWeek`-Funktion ändert eine bestimmte Datums-/Uhrzeitangabe, indem sie sie auf den Beginn der Woche (Montag um 00:00 Uhr) setzt.
+Die Funktion `truncateToStartOfWeek` ändert eine bestimmte Datums-/Uhrzeitangabe, indem sie sie auf den Beginn der Woche (Montag um 00:00 Uhr) festlegt.
 
 +++Syntax
 
@@ -1218,7 +1218,7 @@ Die `truncateToStartOfWeek`-Funktion ändert eine bestimmte Datums-/Uhrzeitangab
 
 ### truncateToStartOfYear {#truncate-year}
 
-Verwenden Sie die `truncateToStartOfYear`, um eine bestimmte Datums-/Uhrzeitangabe zu ändern, indem Sie sie auf den ersten Tag des Jahres (1. Januar) um 0:00 Uhr kürzen.
+Mit der Funktion `truncateToStartOfYear` können Sie eine bestimmte Datums-/Uhrzeitangabe ändern, indem Sie sie auf den ersten Tag des Jahres (1. Januar) um 0:00 Uhr kürzen.
 
 +++Syntax
 
@@ -1235,7 +1235,7 @@ Verwenden Sie die `truncateToStartOfYear`, um eine bestimmte Datums-/Uhrzeitanga
 
 ### weekOfYear {#week-of-year}
 
-Verwenden Sie die `weekOfYear`-Funktion, um die Woche des Jahres abzurufen.
+Verwenden Sie die Funktion `weekOfYear`, um die Woche des Jahres abzurufen.
 
 +++Syntax
 
@@ -1257,7 +1257,7 @@ The following operation gets all the values for the map `identityMap`.
 
 ### diffInYears {#diff-years}
 
-Verwenden Sie die `diffInYears`-Funktion, um die Differenz zwischen zwei Daten in Jahren zurückzugeben.
+Verwenden Sie die Funktion `diffInYears`, um die Differenz zwischen zwei Daten als Jahre zurückzugeben.
 
 +++Syntax
 
@@ -1558,7 +1558,7 @@ Die `elseif`-Anweisung gibt eine neue Bedingung an, die geprüft wird, wenn die 
 
 ### außer {#unless}
 
-Verwenden Sie den `unless` Helper , um einen bedingten Block zu definieren. Im Gegensatz zur Hilfsfunktion `if` wird der Block gerendert, wenn die Auswertung des Ausdrucks „falsch“ zurückgibt.
+Der Helper `unless` dient zur Definition eines bedingten Blocks. Im Gegensatz zur Hilfsfunktion `if` wird der Block gerendert, wenn die Auswertung des Ausdrucks „falsch“ zurückgibt.
 
 +++Syntax
 
@@ -1582,11 +1582,11 @@ Some edu specific content
 
 ### jeweils {#each}
 
-Verwenden Sie den `each` Helper , um die Elemente eines Arrays zu verarbeiten.
+Verwenden Sie den `each`-Helfer, um die Elemente eines Arrays zu verarbeiten.
 
-Die Hilfsstruktur ist `{{#each ArrayName}}` YourContent-`{{/each}}`
+Die Hilfsstruktur ist `{{#each ArrayName}}` YourContent `{{/each}}`
 
-Sie können das Keyword `this` innerhalb des Blocks verwenden, um auf die einzelnen Array-Elemente zu verweisen. Verwenden Sie `{{@index}}` , um den Index des Array-Elements zu rendern.
+Sie können das Keyword `this` innerhalb des Blocks verwenden, um auf die einzelnen Array-Elemente zu verweisen. Verwenden Sie `{{@index}}`, um den Index des Array-Elements zu rendern.
 
 +++Syntax
 
@@ -1618,7 +1618,7 @@ So wird eine Liste von Produkten dargestellt, die dieser Benutzer in den Warenko
 
 ### mit {#with}
 
-Verwenden Sie den `with` Helper , um das Evaluierungs-Token des Vorlagenteils zu ändern.
+Verwenden Sie den Helper `with`, um das Evaluierungs-Token des Vorlagenteils zu ändern.
 
 +++Syntax
 
@@ -1632,7 +1632,7 @@ Der Helper `with` ist auch nützlich, um die Kurzform einer Variable zu definier
 
 **Beispiel**
 
-Verwenden Sie `with`, um lange Variablennamen in kürzere Namen umzuwandeln:
+`with` zum Aliasnamen langer Variablennamen in kürzere Namen verwenden:
 
 ```sql
 {{#with profile.person.name as |name|}}
@@ -1675,15 +1675,15 @@ Im folgenden Beispiel können Sie die Gesamtsumme der Preise für Produkte im Wa
 >
 >Diese Funktion ist nur eingeschränkt verfügbar. Wenden Sie sich an Ihre Adobe-Ansprechperson, um Zugriff zu erhalten.
 
-Verwenden Sie den `executionMetadata`, um benutzerdefinierte Schlüssel-Wert-Paare dynamisch im Ausführungskontext der Nachricht zu erfassen und zu speichern.
+Verwenden Sie `executionMetadata`, um benutzerdefinierte Schlüssel-Wert-Paare dynamisch im Ausführungskontext der Nachricht zu erfassen und zu speichern.
 
 Mit dieser Funktion können Sie kontextuelle Informationen an beliebige native Aktionen Ihrer Kampagnen oder Journeys anhängen. Verwenden Sie diese Option, um kontextuelle Echtzeit-Versanddaten für verschiedene Zwecke in externe Systeme zu exportieren, z. B. Tracking, Analyse, Personalisierung und nachgelagerte Verarbeitung.
 
 >[!NOTE]
 >
->Benutzerdefinierte Aktionen unterstützen die `executionMetadata` nicht.
+>Benutzerdefinierte Aktionen unterstützen die Funktion `executionMetadata` nicht.
 
-Beispielsweise können Sie den `executionMetadata` Helper verwenden, um eine bestimmte ID an jeden Versand anzuhängen, der an jedes Profil gesendet wird. Diese Informationen werden zur Laufzeit generiert und die angereicherten Ausführungsmetadaten können dann zur nachgelagerten Abstimmung mit einer externen Reporting-Plattform exportiert werden.
+Beispielsweise können Sie den Helper `executionMetadata` verwenden, um eine bestimmte ID an jeden Versand anzuhängen, der an jedes Profil gesendet wird. Diese Informationen werden zur Laufzeit generiert und die angereicherten Ausführungsmetadaten können dann zur nachgelagerten Abstimmung mit einer externen Reporting-Plattform exportiert werden.
 
 +++Syntax
 
@@ -1699,9 +1699,9 @@ Wählen Sie in einer Kampagne oder Journey ein beliebiges Element aus Ihrem Kana
 
 >[!NOTE]
 >
->Die `executionMetadata` Funktion ist nicht sichtbar, wenn der Inhalt selbst angezeigt wird.
+>Die Funktion `executionMetadata` ist nicht sichtbar, wenn der Inhalt selbst angezeigt wird.
 
-Zur Laufzeit wird der Metadatenwert dem vorhandenen **[!UICONTROL Nachrichten-Feedback-Ereignisdatensatz“ hinzugefügt]** wobei das folgende Schema hinzugefügt wird:
+Zur Laufzeit wird der Metadatenwert dem vorhandenen **[!UICONTROL Nachrichten-Feedback-Ereignisdatensatz]** mit der folgenden Schemaerweiterung hinzugefügt:
 
 ```
 "_experience": {
@@ -1742,7 +1742,7 @@ Verwenden Sie Zuordnungsfunktionen in der Personalisierung, um die Interaktion m
 
 ### get {#get}
 
-Verwenden Sie die Funktion `get` , um den Wert einer Zuordnung für einen bestimmten Schlüssel abzurufen.
+Mit der Funktion `get` können Sie den Wert einer Zuordnung für einen bestimmten Schlüssel abrufen.
 
 +++Syntax
 
@@ -1762,7 +1762,7 @@ Die folgende Operation ruft den Wert der Identitätszuordnung für den Schlüsse
 
 ### keys {#keys}
 
-Verwenden Sie die Funktion `keys` , um alle Schlüssel für eine bestimmte Zuordnung abzurufen.
+Mit der Funktion `keys` können Sie alle Schlüssel für eine bestimmte Zuordnung abrufen.
 
 +++Syntax
 
@@ -1772,7 +1772,7 @@ Verwenden Sie die Funktion `keys` , um alle Schlüssel für eine bestimmte Zuord
 
 **Beispiel**
 
-Mit dem folgenden Vorgang werden alle Schlüssel für die `identityMap` abgerufen.
+Der folgende Vorgang ruft alle Schlüssel für die Zuordnung `identityMap` ab.
 
 ```sql
 {%= keys(identityMap) %}
@@ -1792,7 +1792,7 @@ Die `values`-Funktion wird zum Abrufen aller Werte einer gegebenen Zuordnung ver
 
 **Beispiel**
 
-Mit dem folgenden Vorgang werden alle Werte für die `identityMap` abgerufen.
+Der folgende Vorgang ruft alle Werte für die Zuordnung `identityMap` ab.
 
 ```sql
 {%= values(identityMap) %}
@@ -1806,7 +1806,7 @@ Erfahren Sie, wie Sie im Personalisierungseditor arithmetische Funktionen verwen
 
 ### absolute {#absolute}
 
-Verwenden Sie die Funktion `absolute` , um eine Zahl in ihren absoluten Wert zu konvertieren.
+Verwenden Sie die Funktion `absolute`, um eine Zahl in ihren absoluten Wert zu konvertieren.
 
 +++Syntax
 
@@ -1818,7 +1818,7 @@ Verwenden Sie die Funktion `absolute` , um eine Zahl in ihren absoluten Wert zu 
 
 ### formatNumber {#format-number}
 
-Verwenden Sie die Funktion `formatNumber` , um eine beliebige Zahl in eine sprachabhängige Darstellung zu formatieren.
+Verwenden Sie die Funktion `formatNumber`, um eine beliebige Zahl in eine sprachabhängige Darstellung zu formatieren.
 
 Sie akzeptiert eine Zahl und eine Zeichenfolge, die das Gebietsschema darstellt, und gibt eine formatierte Zeichenfolge der Zahl im gewünschten Gebietsschema zurück.
 
@@ -1828,7 +1828,7 @@ Sie akzeptiert eine Zahl und eine Zeichenfolge, die das Gebietsschema darstellt,
 {%= formatNumber(number/double,string) %}: string
 ```
 
-Sie können Formatierungen und gültige Gebietsschemata verwenden, die in der [Dokumentation zu Oracle &#x200B;](https://docs.oracle.com/javase/8/docs/api/java/util/Locale.html) und [Unterstützte Gebietsschemata](https://www.oracle.com/java/technologies/javase/jdk11-suported-locales.html){_blank} zusammengefasst sind
+Sie können Formatierungen und gültige Gebietsschemata verwenden, die in der [Dokumentation zu Oracle](https://docs.oracle.com/javase/8/docs/api/java/util/Locale.html) und [Unterstützte Gebietsschemata](https://www.oracle.com/java/technologies/javase/jdk11-suported-locales.html){_blank} zusammengefasst sind.
 
 **Beispiel**
 
@@ -1842,7 +1842,7 @@ Diese Abfrage gibt eine formatierte Zeichenfolge auf Arabisch zurück, die 12345
 
 ### random {#random}
 
-Verwenden Sie die Funktion `random` , um einen zufälligen Wert zwischen 0 und 1 zurückzugeben.
+Verwenden Sie die Funktion `random`, um einen zufälligen Wert zwischen 0 und 1 zurückzugeben.
 
 +++Syntax
 
@@ -1854,7 +1854,7 @@ Verwenden Sie die Funktion `random` , um einen zufälligen Wert zwischen 0 und 1
 
 ### roundDown {#round-down}
 
-Mit der Funktion `roundDown` können Sie eine Zahl abrunden.
+Mit der Funktion `roundDown` kann eine Zahl abgerundet werden.
 
 +++Syntax
 
@@ -1866,7 +1866,7 @@ Mit der Funktion `roundDown` können Sie eine Zahl abrunden.
 
 ### roundUp {#round-up}
 
-Mit der Funktion `roundUp` können Sie eine Zahl aufrunden.
+Mit der Funktion `roundUp` kann eine Zahl aufgerundet werden.
 
 +++Syntax
 
@@ -1898,7 +1898,7 @@ Diese Abfrage gibt den Hexadezimalwert 158 als 9e zurück.
 
 ### toInt {#to-int}
 
-Verwenden Sie die Funktion `toInt` , um Typen (number, double, integer, long, float, short, byte, boolean, string) in eine Ganzzahl zu konvertieren.
+Verwenden Sie die Funktion `toInt`, um Typen (number, double, integer, long, float, short, byte, boolean, string) in eine Ganzzahl zu konvertieren.
 
 +++Syntax
 
@@ -1918,7 +1918,7 @@ Diese Abfrage gibt den ganzzahligen Wert von 42,6 als 42 zurück.
 
 ### toPercentage {#to-percentage}
 
-Verwenden Sie die Funktion `toPercentage` , um eine Zahl in einen Prozentwert zu konvertieren.
+Verwenden Sie die Funktion `toPercentage`, um eine Zahl in einen Prozentwert zu konvertieren.
 
 +++Syntax
 
@@ -1930,7 +1930,7 @@ Verwenden Sie die Funktion `toPercentage` , um eine Zahl in einen Prozentwert zu
 
 ### toPrecision {#to-precision}
 
-Verwenden Sie die Funktion `toPrecision` , um eine Zahl in die erforderliche Präzision zu konvertieren.
+Verwenden Sie die Funktion `toPrecision`, um eine Zahl in die erforderliche Präzision zu konvertieren.
 
 +++Syntax
 
@@ -2070,7 +2070,7 @@ Die folgende Funktion kombiniert die Stadt und das Land des Profils in einer ein
 
 ### enthält {#contains}
 
-Verwenden Sie die Funktion `contains` , um zu bestimmen, ob eine Zeichenfolge eine angegebene Unterzeichenfolge enthält.
+Mit der Funktion `contains` können Sie bestimmen, ob eine Zeichenfolge eine angegebene Unterzeichenfolge enthält.
 
 +++Syntax
 
@@ -2086,13 +2086,13 @@ Verwenden Sie die Funktion `contains` , um zu bestimmen, ob eine Zeichenfolge ei
 
 **Beispiele**
 
-* Die folgende Funktion prüft, ob der Vorname des Profils den Buchstaben A enthält (in Groß- oder Kleinbuchstaben). Wenn das Profil dies tut, wird `true` zurückgegeben. Wenn nicht, wird `false` zurückgegeben.
+* Die folgende Funktion prüft, ob der Vorname des Profils den Buchstaben A enthält (in Groß- oder Kleinbuchstaben). Wenn das Profil dies tut, wird `true` zurückgegeben. Andernfalls wird `false` zurückgegeben.
 
   ```sql
   {%= contains(profile.person.name.firstName, "A", false) %}
   ```
 
-* Die folgende Abfrage bestimmt bei Beachtung der Groß-/Kleinschreibung, ob die E-Mail-Adresse der Person die `2010@gm` enthält.
+* Die folgende Abfrage bestimmt bei Beachtung der Groß-/Kleinschreibung, ob die E-Mail-Adresse der Person die Zeichenfolge `2010@gm` enthält.
 
   ```sql
   {%= contains(profile.person.emailAddress,"2010@gm") %}
@@ -2102,7 +2102,7 @@ Verwenden Sie die Funktion `contains` , um zu bestimmen, ob eine Zeichenfolge ei
 
 ### doesNotContain {#doesNotContain}
 
-Verwenden Sie die Funktion `doesNotContain` , um zu bestimmen, ob eine Zeichenfolge eine angegebene Unterzeichenfolge nicht enthält.
+Mit der Funktion `doesNotContain` können Sie bestimmen, ob eine Zeichenfolge eine angegebene Unterzeichenfolge nicht enthält.
 
 +++Syntax
 
@@ -2118,7 +2118,7 @@ Verwenden Sie die Funktion `doesNotContain` , um zu bestimmen, ob eine Zeichenfo
 
 **Beispiel**
 
-Die folgende Abfrage bestimmt bei Beachtung der Groß-/Kleinschreibung, ob die E-Mail-Adresse der Person die `2010@gm` nicht enthält.
+Die folgende Abfrage bestimmt bei Beachtung der Groß-/Kleinschreibung, ob die E-Mail-Adresse der Person die Zeichenfolge `2010@gm` nicht enthält.
 
 ```sql
 {%= doesNotContain(profile.person.emailAddress,"2010@gm")%}
@@ -2128,7 +2128,7 @@ Die folgende Abfrage bestimmt bei Beachtung der Groß-/Kleinschreibung, ob die E
 
 ### doesNotEndWith {#doesNotEndWith}
 
-Verwenden Sie die Funktion `doesNotEndWith` , um zu bestimmen, ob eine Zeichenfolge nicht mit einer angegebenen Unterzeichenfolge endet.
+Mit der Funktion `doesNotEndWith` können Sie bestimmen, ob eine Zeichenfolge nicht mit einer angegebenen Unterzeichenfolge endet.
 
 +++Syntax
 
@@ -2154,7 +2154,7 @@ doesNotEndWith(person.emailAddress,".com")
 
 ### doesNotStartWith {#doesNotStartWith}
 
-Verwenden Sie die Funktion `doesNotStartWith` , um zu bestimmen, ob eine Zeichenfolge nicht mit einer angegebenen Unterzeichenfolge beginnt.
+Mit der Funktion `doesNotStartWith` können Sie bestimmen, ob eine Zeichenfolge nicht mit einer angegebenen Unterzeichenfolge beginnt.
 
 +++Syntax
 
@@ -2180,7 +2180,7 @@ Die folgende Abfrage bestimmt bei Beachtung der Groß-/Kleinschreibung, ob der N
 
 ### encode64 {#encode64}
 
-Verwenden Sie die Funktion `encode64` zum Codieren einer Zeichenfolge, um personenbezogene Daten (PI) beizubehalten, z. B. zur Aufnahme in eine URL.
+Verwenden Sie die Funktion `encode64`, um eine Zeichenfolge zu kodieren, um personenbezogene Daten (PI) beizubehalten, z. B. um in eine URL aufgenommen zu werden.
 
 +++Syntax
 
@@ -2192,7 +2192,7 @@ Verwenden Sie die Funktion `encode64` zum Codieren einer Zeichenfolge, um person
 
 ### endsWith {#endsWith}
 
-Verwenden Sie die Funktion `endsWith` , um zu bestimmen, ob eine Zeichenfolge mit einer angegebenen Unterzeichenfolge endet.
+Mit der Funktion `endsWith` können Sie bestimmen, ob eine Zeichenfolge mit einer angegebenen Unterzeichenfolge endet.
 
 +++Syntax
 
@@ -2233,7 +2233,7 @@ Mit der Funktion `equals` können Sie bestimmen, ob eine Zeichenfolge gleich der
 
 **Beispiel**
 
-Die folgende Abfrage bestimmt bei Beachtung der Groß-/Kleinschreibung, ob der Name der Person `John` ist.
+Die folgende Abfrage bestimmt bei Beachtung der Groß-/Kleinschreibung, ob der Name der Person `John` lautet.
 
 ```sql
 {%=equals(profile.person.name,"John") %}
@@ -2258,7 +2258,7 @@ Mit der Funktion `equalsIgnoreCase` können Sie bestimmen, ob eine Zeichenfolge 
 
 **Beispiel**
 
-Die folgende Abfrage bestimmt ohne Berücksichtigung der Groß-/Kleinschreibung, ob der Name der Person `John` ist.
+Die folgende Abfrage bestimmt ohne Berücksichtigung der Groß-/Kleinschreibung, ob der Name der Person `John` lautet.
 
 ```sql
 {%= equalsIgnoreCase(profile.person.name,"John") %}
@@ -2288,7 +2288,7 @@ Mit der folgenden Abfrage wird die E-Mail-Domain der persönlichen E-Mail-Adress
 
 ### formatCurrency {#format-currency}
 
-Verwenden Sie die Funktion `formatCurrency` , um eine beliebige Zahl in die entsprechende sprachabhängige Währungsdarstellung zu konvertieren, je nachdem, welches Gebietsschema als Zeichenfolge im zweiten Argument übergeben wurde.
+Verwenden Sie die Funktion `formatCurrency`, um eine beliebige Zahl in die entsprechende sprachabhängige Währungsdarstellung zu konvertieren, je nachdem, welches Gebietsschema als Zeichenfolge im zweiten Argument übergeben wurde.
 
 +++Syntax
 
@@ -2308,7 +2308,7 @@ Diese Abfrage gibt 56,00 £ zurück.
 
 ### getUrlHost {#get-url-host}
 
-Verwenden Sie die Funktion `getUrlHost` , um den Host-Namen einer URL abzurufen.
+Verwenden Sie die Funktion `getUrlHost`, um den Host-Namen einer URL abzurufen.
 
 +++Syntax
 
@@ -2328,7 +2328,7 @@ Gibt „www.myurl.com“ zurück
 
 ### getUrlPath {#get-url-path}
 
-Verwenden Sie die Funktion `getUrlPath` , um den Pfad nach dem Domain-Namen einer URL abzurufen.
+Verwenden Sie die Funktion `getUrlPath`, um den Pfad nach dem Domain-Namen einer URL abzurufen.
 
 +++Syntax
 
@@ -2348,7 +2348,7 @@ Gibt „/contact.html“ zurück
 
 ### getUrlProtocol {#get-url-protocol}
 
-Verwenden Sie die Funktion `getUrlProtocol` , um das Protokoll einer URL abzurufen.
+Verwenden Sie die Funktion `getUrlProtocol`, um das Protokoll einer URL abzurufen.
 
 +++Syntax
 
@@ -2368,7 +2368,7 @@ Gibt „http“ zurück
 
 ### indexOf {#index-of}
 
-Verwenden Sie die Funktion `indexOf` , um die Position (im ersten Argument) des ersten Auftretens des zweiten Parameters zurückzugeben. Gibt -1 zurück, wenn keine Übereinstimmung vorliegt.
+Verwenden Sie die Funktion `indexOf`, um die Position (im ersten Argument) des ersten Auftretens des zweiten Parameters zurückzugeben. Gibt -1 zurück, wenn keine Übereinstimmung vorliegt.
 
 +++Syntax
 
@@ -2393,7 +2393,7 @@ Gibt 6 zurück.
 
 ### isEmpty {#isEmpty}
 
-Verwenden Sie die Funktion `isEmpty` , um zu bestimmen, ob eine Zeichenfolge leer ist.
+Mit der Funktion `isEmpty` können Sie ermitteln, ob eine Zeichenfolge leer ist.
 
 +++Syntax
 
@@ -2413,7 +2413,7 @@ Die folgende Funktion gibt „wahr“ zurück, wenn die Mobiltelefonnummer des P
 
 ### isNotEmpty {#is-not-empty}
 
-Verwenden Sie die Funktion `isNotEmpty` , um zu bestimmen, ob eine Zeichenfolge nicht leer ist.
+Mit der Funktion `isNotEmpty` können Sie ermitteln, ob eine Zeichenfolge nicht leer ist.
 
 +++Syntax
 
@@ -2433,7 +2433,7 @@ Die folgende Funktion gibt „wahr“ zurück, wenn die Mobiltelefonnummer des P
 
 ### lastIndexOf {#last-index-of}
 
-Verwenden Sie die Funktion `lastIndexOf` , um die Position (im ersten Argument) des letzten Auftretens des zweiten Parameters zurückzugeben. Gibt -1 zurück, wenn keine Übereinstimmung vorliegt.
+Verwenden Sie die Funktion `lastIndexOf`, um die Position (im ersten Argument) des letzten Auftretens des zweiten Parameters zurückzugeben. Gibt -1 zurück, wenn keine Übereinstimmung vorliegt.
 
 +++Syntax
 
@@ -2458,7 +2458,7 @@ Gibt 7 zurück.
 
 ### leftTrim {#leftTrim}
 
-Verwenden Sie die Funktion `leftTrim` , um Leerzeichen vom Anfang einer Zeichenfolge zu entfernen.
+Mit der Funktion `leftTrim` können Sie Leerzeichen vom Anfang einer Zeichenfolge entfernen.
 
 +++Syntax
 
@@ -2470,7 +2470,7 @@ Verwenden Sie die Funktion `leftTrim` , um Leerzeichen vom Anfang einer Zeichenf
 
 ### length {#length}
 
-Verwenden Sie die Funktion `length` , um die Anzahl der Zeichen in einer Zeichenfolge oder einem Ausdruck abzurufen.
+Mit der Funktion `length` können Sie die Anzahl der Zeichen in einer Zeichenfolge oder einem Ausdruck abrufen.
 
 +++Syntax
 
@@ -2490,7 +2490,7 @@ Die folgende Funktion gibt die Länge des Stadtnamens des Profils zurück.
 
 ### like {#like}
 
-Verwenden Sie die Funktion `like` , um zu bestimmen, ob eine Zeichenfolge einem angegebenen Muster entspricht.
+Mit der Funktion `like` können Sie ermitteln, ob eine Zeichenfolge einem angegebenen Muster entspricht.
 
 +++Syntax
 
@@ -2505,7 +2505,7 @@ Verwenden Sie die Funktion `like` , um zu bestimmen, ob eine Zeichenfolge einem 
 
 **Beispiel**
 
-Die folgende Abfrage ruft alle Städte ab, in denen Profile leben, und enthält die `es`.
+Die folgende Abfrage ruft alle Städte ab, in denen Profile leben und die das Muster `es` enthalten.
 
 ```sql
 {%= like(profile.homeAddress.city, "%es%")%}
@@ -2515,7 +2515,7 @@ Die folgende Abfrage ruft alle Städte ab, in denen Profile leben, und enthält 
 
 ### lowerCase {#lower}
 
-Verwenden Sie die Funktion `lowerCase` , um eine Zeichenfolge in Kleinbuchstaben zu konvertieren.
+Verwenden Sie die Funktion `lowerCase`, um eine Zeichenfolge in Kleinbuchstaben zu konvertieren.
 
 +++Syntax
 
@@ -2535,7 +2535,7 @@ Mit dieser Funktion wird der Vorname des Profils in Kleinbuchstaben umgewandelt.
 
 ### „matches“ {#matches}
 
-Verwenden Sie die Funktion `matches` , um zu bestimmen, ob eine Zeichenfolge mit einem bestimmten regulären Ausdruck übereinstimmt. Weitere Informationen zu Übereinstimmungsmustern in regulären Ausdrücken finden Sie in [Dokumentation zu Oracle](https://docs.oracle.com/javase/8/docs/api/java/util/regex/Pattern.html).
+Mit der Funktion `matches` können Sie ermitteln, ob eine Zeichenfolge mit einem bestimmten regulären Ausdruck übereinstimmt. Weitere Informationen zu Übereinstimmungsmustern in regulären Ausdrücken finden Sie in der [Dokumentation zu Oracle](https://docs.oracle.com/javase/8/docs/api/java/util/regex/Pattern.html).
 
 +++Syntax
 
@@ -2545,7 +2545,7 @@ Verwenden Sie die Funktion `matches` , um zu bestimmen, ob eine Zeichenfolge mit
 
 **Beispiel**
 
-Die folgende Abfrage bestimmt ohne Unterscheidung der Groß-/Kleinschreibung, ob der Name der Person mit `John` beginnt.
+Die folgende Abfrage bestimmt ohne Berücksichtigung der Groß-/Kleinschreibung, ob der Name der Person mit `John` beginnt.
 
 ```sql
 {%= matches(person.name.,"(?i)^John") %}
@@ -2555,7 +2555,7 @@ Die folgende Abfrage bestimmt ohne Unterscheidung der Groß-/Kleinschreibung, ob
 
 ### mask {#mask}
 
-Verwenden Sie die Funktion `mask` , um einen Teil einer Zeichenfolge durch „X“-Zeichen zu ersetzen.
+Verwenden Sie die Funktion `mask`, um einen Teil einer Zeichenfolge durch „X“-Zeichen zu ersetzen.
 
 +++Syntax
 
@@ -2577,7 +2577,7 @@ Die Abfrage gibt `1XXXXXX89` zurück.
 
 ### md5 {#md5}
 
-Verwenden Sie die Funktion `md5` , um den MD5-Hash einer Zeichenfolge zu berechnen und zurückzugeben.
+Verwenden Sie die Funktion `md5`, um den MD5-Hash einer Zeichenfolge zu berechnen und zurückzugeben.
 
 +++Syntax
 
@@ -2597,7 +2597,7 @@ Gibt „5eb63bbbe01eeed093cb22bb8f5acdc3“ zurück
 
 ### notEqualTo {#notEqualTo}
 
-Verwenden Sie die Funktion `notEqualTo` , um zu bestimmen, ob eine Zeichenfolge nicht gleich der angegebenen Zeichenfolge ist.
+Mit der Funktion `notEqualTo` können Sie ermitteln, ob eine Zeichenfolge nicht gleich der angegebenen Zeichenfolge ist.
 
 +++Syntax
 
@@ -2612,7 +2612,7 @@ Verwenden Sie die Funktion `notEqualTo` , um zu bestimmen, ob eine Zeichenfolge 
 
 **Beispiel**
 
-Die folgende Abfrage bestimmt bei Beachtung der Groß-/Kleinschreibung, ob der Name der Person nicht `John` ist.
+Die folgende Abfrage bestimmt bei Beachtung der Groß-/Kleinschreibung, ob der Name der Person nicht `John` lautet.
 
 ```sql
 {%= notEqualTo(profile.person.name,"John") %}
@@ -2622,7 +2622,7 @@ Die folgende Abfrage bestimmt bei Beachtung der Groß-/Kleinschreibung, ob der N
 
 ### notEqualWithIgnoreCase {#not-equal-with-ignore-case}
 
-Verwenden Sie die `notEqualWithIgnoreCase`-Funktion, um zwei Zeichenfolgen zu vergleichen, wobei die Groß-/Kleinschreibung ignoriert wird.
+Verwenden Sie die Funktion `notEqualWithIgnoreCase`, um zwei Zeichenfolgen zu vergleichen, wobei die Groß-/Kleinschreibung ignoriert wird.
 
 +++Syntax
 
@@ -2637,7 +2637,7 @@ Verwenden Sie die `notEqualWithIgnoreCase`-Funktion, um zwei Zeichenfolgen zu ve
 
 **Beispiel**
 
-Die folgende Abfrage bestimmt, ob der Name der Person nicht `john` ist, wobei nicht zwischen Groß- und Kleinschreibung unterschieden wird.
+Die folgende Abfrage bestimmt, ob der Name der Person nicht `john` lautet, wobei nicht zwischen Groß- und Kleinschreibung unterschieden wird.
 
 ```sql
 {%= notEqualTo(profile.person.name,"john") %}
@@ -2647,7 +2647,7 @@ Die folgende Abfrage bestimmt, ob der Name der Person nicht `john` ist, wobei ni
 
 ### regexGroup {#regexGroup}
 
-Verwenden Sie die `regexGroup`-Funktion, um spezifische Informationen basierend auf dem bereitgestellten regulären Ausdruck zu extrahieren.
+Verwenden Sie die Funktion `regexGroup`, um spezifische Informationen basierend auf dem bereitgestellten regulären Ausdruck zu extrahieren.
 
 +++Syntax
 
@@ -2673,7 +2673,7 @@ Mit der folgenden Abfrage wird der Domain-Name aus einer E-Mail-Adresse extrahie
 
 ### replace {#replace}
 
-Verwenden Sie die Funktion `replace` , um eine bestimmte Unterzeichenfolge in einer Zeichenfolge durch eine andere Unterzeichenfolge zu ersetzen.
+Verwenden Sie die Funktion `replace`, um eine bestimmte Teilzeichenfolge in einer Zeichenfolge durch eine andere Teilzeichenfolge zu ersetzen.
 
 +++Syntax
 
@@ -2699,7 +2699,7 @@ Gibt `Hello Mark, here is your monthly newsletter!` zurück
 
 ### replaceAll {#replaceAll}
 
-Verwenden Sie die Funktion `replaceAll` , um alle Unterzeichenfolgen eines Textes, die mit dem Regex-Ausdruck übereinstimmen, durch die angegebene literale Ersatzzeichenfolge zu ersetzen. Regex verfügt über eine besondere Handhabung von `\` und `+` und alle Regex-Ausdrücke folgen der PQL-Escaping-Strategie. Die Ersetzung erfolgt vom Anfang der Zeichenfolge zum Ende, z. B. führt ein Ersetzen von `aa` durch `b` in der Zeichenfolge `aaa` zu `ba` statt zu `ab`.
+Verwenden Sie die Funktion `replaceAll`, um alle Unterzeichenfolgen eines Textes, die mit dem Regex-Ausdruck übereinstimmen, durch die angegebene literale Ersatzzeichenfolge zu ersetzen. Regex hat eine besondere Handhabung für `\` und `+`, und alle Regex-Ausdrücke folgen der PQL-Escaping-Strategie. Die Ersetzung erfolgt vom Anfang der Zeichenfolge zum Ende, z. B. führt das Ersetzen von `aa` durch `b` in der Zeichenfolge `aaa` zu `ba` und nicht zu `ab`.
 
 +++Syntax
 
@@ -2750,7 +2750,7 @@ Gibt `0b0b207880b999adaad6231026abf87caa30760b6f326b21727b61139332257d` zurück
 
 ### split {#split}
 
-Verwenden Sie die Funktion `split` , um eine Zeichenfolge durch ein bestimmtes Zeichen zu teilen.
+Verwenden Sie die Funktion `split`, um eine Zeichenfolge durch ein bestimmtes Zeichen zu teilen.
 
 +++Syntax
 
@@ -2762,7 +2762,7 @@ Verwenden Sie die Funktion `split` , um eine Zeichenfolge durch ein bestimmtes Z
 
 ### startsWith {#startsWith}
 
-Verwenden Sie die Funktion `startsWith` , um zu bestimmen, ob eine Zeichenfolge mit einer angegebenen Unterzeichenfolge beginnt.
+Mit der Funktion `startsWith` können Sie bestimmen, ob eine Zeichenfolge mit einer angegebenen Unterzeichenfolge beginnt.
 
 +++Syntax
 
@@ -2806,7 +2806,7 @@ Die Funktion `stringToDate` konvertiert einen Zeichenfolgenwert in einen Datums-
 
 ### string_to_integer {#string-to-integer}
 
-Verwenden Sie die Funktion `string_to_integer` , um einen Zeichenfolgenwert in einen ganzzahligen Wert zu konvertieren.
+Verwenden Sie die Funktion `string_to_integer`, um einen Zeichenfolgenwert in einen ganzzahligen Wert zu konvertieren.
 
 +++Syntax
 
@@ -2818,7 +2818,7 @@ Verwenden Sie die Funktion `string_to_integer` , um einen Zeichenfolgenwert in e
 
 ### stringToNumber {#string-to-number}
 
-Verwenden Sie die Funktion `stringToNumber` , um eine Zeichenfolge in eine Zahl zu konvertieren. Bei einer ungültigen Eingabe wird dieselbe Zeichenfolge als Ausgabe zurückgegeben.
+Verwenden Sie die Funktion `stringToNumber`, um eine Zeichenfolge in eine Zahl zu konvertieren. Bei einer ungültigen Eingabe wird dieselbe Zeichenfolge als Ausgabe zurückgegeben.
 
 +++Syntax
 
@@ -2830,7 +2830,7 @@ Verwenden Sie die Funktion `stringToNumber` , um eine Zeichenfolge in eine Zahl 
 
 ### substr {#sub-string}
 
-Verwenden Sie die Funktion `substr` , um die Unterzeichenfolge des Zeichenfolgenausdrucks zwischen dem Anfangsindex und dem Endindex zurückzugeben.
+Verwenden Sie die Funktion `substr`, um die Unterzeichenfolge des Zeichenfolgenausdrucks zwischen dem Anfangsindex und dem Endindex zurückzugeben.
 
 +++Syntax
 
@@ -2842,7 +2842,7 @@ Verwenden Sie die Funktion `substr` , um die Unterzeichenfolge des Zeichenfolgen
 
 ### titleCase {#titleCase}
 
-Verwenden Sie die Funktion `titleCase` , um die ersten Buchstaben jedes Wortes einer Zeichenfolge großzuschreiben.
+Mit der Funktion `titleCase` werden die ersten Buchstaben jedes Wortes einer Zeichenfolge großgeschrieben.
 
 +++Syntax
 
@@ -2862,7 +2862,7 @@ Wenn die Person in der Washington High Street lebt, gibt diese Funktion `Washing
 
 ### toBool {#to-bool}
 
-Verwenden Sie die Funktion `toBool` , um einen Argumentwert je nach Typ in einen booleschen Wert zu konvertieren.
+Verwenden Sie die Funktion `toBool`, um einen Argumentwert je nach Typ in einen booleschen Wert zu konvertieren.
 
 +++Syntax
 
@@ -2874,7 +2874,7 @@ Verwenden Sie die Funktion `toBool` , um einen Argumentwert je nach Typ in einen
 
 ### toDateTime {#to-date-time}
 
-Verwenden Sie die Funktion `toDateTime` , um die Zeichenfolge in ein Datum zu konvertieren. Bei einer ungültigen Eingabe wird als Ausgabe das Epochen-Datum zurückgegeben.
+Verwenden Sie die Funktion `toDateTime`, um die Zeichenfolge in ein Datum zu konvertieren. Bei einer ungültigen Eingabe wird als Ausgabe das Epochen-Datum zurückgegeben.
 
 +++Syntax
 
@@ -2886,7 +2886,7 @@ Verwenden Sie die Funktion `toDateTime` , um die Zeichenfolge in ein Datum zu ko
 
 ### toDateTimeOnly {#to-date-time-only}
 
-Verwenden Sie die Funktion `toDateTimeOnly` , um einen Argumentwert in einen Uhrzeit-/Datumswert zu konvertieren. Bei einer ungültigen Eingabe wird als Ausgabe das Epoch-Datum zurückgegeben. Diese Funktion akzeptiert die Feldtypen string, date, long und integer.
+Verwenden Sie die Funktion `toDateTimeOnly`, um einen Argumentwert in einen Uhrzeit-/Datumswert zu konvertieren. Bei einer ungültigen Eingabe wird als Ausgabe das Epoch-Datum zurückgegeben. Diese Funktion akzeptiert die Feldtypen string, date, long und integer.
 
 +++Syntax
 
@@ -2930,7 +2930,7 @@ Mit dieser Funktion wird der Nachname des Profils in Großbuchstaben umgewandelt
 
 ### urlDecode {#url-decode}
 
-Verwenden Sie die Funktion `urlDecode` zum Decodieren einer URL-codierten Zeichenfolge.
+Verwenden Sie die Funktion `urlDecode`, um eine URL-codierte Zeichenfolge zu decodieren.
 
 +++Syntax
 
@@ -2942,7 +2942,7 @@ Verwenden Sie die Funktion `urlDecode` zum Decodieren einer URL-codierten Zeiche
 
 ### urlEncode {#url-encode}
 
-Verwenden Sie die Funktion `urlEncode` , um eine Zeichenfolge als URL zu codieren.
+Verwenden Sie die Funktion `urlEncode`, um eine Zeichenfolge als URL zu codieren.
 
 +++Syntax
 
