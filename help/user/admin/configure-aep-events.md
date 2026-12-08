@@ -1,6 +1,6 @@
 ---
-title: Erlebnisereignisse und -felder auswählen
-description: Wählen Sie Experience Platform-Ereignisse und -Felder aus, um die Echtzeit-Entscheidungsfindung in Journey auf Grundlage des Kundenverhaltens in Triggern zu ermöglichen.
+title: Select Experience-Ereignisse und -Felder
+description: Select Experience Platform-Ereignisse und -Felder für die Echtzeit-Entscheidungsfindung von Triggern in Journey basierend auf dem Kundenverhalten.
 feature: Setup, Integrations
 role: Admin
 solution: Journey Optimizer B2B Edition, Experience Platform
@@ -26,28 +26,28 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: b5346fc612e8664b7ddbbf40f07789d0c4069117
+source-git-commit: 1d739148fbf05e510451628fe49892c016211d1b
 workflow-type: tm+mt
-source-wordcount: '1639'
+source-wordcount: '1650'
 ht-degree: 13%
 ---
-# Erlebnisereignisse und -felder auswählen
+# Select Experience-Ereignisse und -Felder
 
-Admins können bestimmte Adobe Experience Platform (AEP) [Erlebnisereignisse](https://experienceleague.adobe.com/de/docs/experience-platform/xdm/classes/experienceevent){target="_blank"} und ihre zugehörigen Felder im Vereinigungsschema für Erlebnisereignisse auswählen. Nach der Auswahl können Benutzende Entscheidungsregeln konfigurieren, die auf diese Erlebnisereignisse lauschen, um dynamische und zielgerichtete Kampagnenaktionen zu ermöglichen, die auf nahezu in Echtzeit erfassten Ereignisdaten basieren.
+Admins können bestimmte Adobe Experience Platform (AEP) [Erlebnisereignisse](https://experienceleague.adobe.com/en/docs/experience-platform/xdm/classes/experienceevent){target="_blank"} und die zugehörigen Felder im Vereinigungsschema für Erlebnisereignisse auswählen. Nach der Auswahl können Benutzende Entscheidungsregeln konfigurieren, die auf diese Erlebnisereignisse lauschen, um dynamische und zielgerichtete Kampagnenaktionen zu ermöglichen, die auf nahezu in Echtzeit erfassten Ereignisdaten basieren.
 
 ![Video](../../assets/do-not-localize/icon-video.svg){width="30"} [Videoüberblick ansehen](#overview-video)
 >[!PREREQUISITES]
 >
->Für die Verwendung von Erlebnisereignissen und -feldern in Journey Optimizer B2B Edition sind profilaktivierte Erlebnisereignisschemata erforderlich. Weitere Informationen finden Sie unter [Aktivieren von Echtzeit-Kundenprofilen](https://experienceleague.adobe.com/de/docs/platform-learn/getting-started-for-data-architects-and-data-engineers/enable-profiles){target="_blank"} in den Experience Platform-Tutorials.
+>Für die Verwendung von Erlebnisereignissen und -feldern in Journey Optimizer B2B Edition sind profilaktivierte Erlebnisereignisschemata erforderlich. Weitere Informationen finden Sie unter [Echtzeit-Kundenprofile aktivieren](https://experienceleague.adobe.com/en/docs/platform-learn/getting-started-for-data-architects-and-data-engineers/enable-profiles){target="_blank"} in den Experience Platform-Tutorials.
 
 Die Verwendung von AEP Experience Events in Journey erfolgt in zwei Schritten:
 
-1. Ein Administrator [fügt den Journey Optimizer B2B Edition-Konfigurationen AEP Experience &#x200B;](#add-an-event) und -felder hinzu.
+1. Ein Administrator [fügt den Journey Optimizer B2B Edition-Konfigurationen AEP-Erlebnisereignisse und -felder](#add-an-event) hinzu.
 
 1. In einem Journey verwendet ein Marketer die konfigurierten Ereignisse auf eine dieser zwei Arten:
 
-   * Fügt einen _Lauschen auf ein Ereignis_-Knoten hinzu und [wählt ein Erlebnisereignis aus](../journeys/listen-for-event-nodes.md#experience-events-account-people) um den Fortschritt des Trigger-Journey basierend auf der Echtzeit-Ereignisaktivität während des Journey zu ermitteln.
-   * Fügt den Knoten _Pfade nach Personen aufteilen_ hinzu und konfiguriert einen Pfad [Filtern nach einem Ereignis](../journeys/split-merge-paths-nodes.md#experience-event-history-filtering) aus dem Ordner **[!UICONTROL Ereignisverlauf]**.
+   * Fügt einen _Ereignisüberwachungsknoten_ hinzu und [wählt ein Erlebnisereignis](../journeys/listen-for-event-nodes.md#experience-events-account-people) zum Trigger-Journey-Fortschritt auf der Grundlage der Echtzeit-Ereignisaktivität während des Journey aus.
+   * Fügt einen Knoten _Pfade nach Personen_ aufteilen und konfiguriert einen Pfad zum [Filtern eines Ereignisses](../journeys/split-merge-paths-nodes.md#experience-event-history-filtering) aus dem Ordner **[!UICONTROL Ereignisverlauf]**.
 
 >[!BEGINSHADEBOX]
 
@@ -69,35 +69,35 @@ Beachten Sie bei der Auswahl von Ereignissen zur Erreichung Ihrer Unternehmenszi
 
 >[!NOTE]
 >
->Bei der Auswahl von XDM-Feldern für _[!UICONTROL Standard]_, _[!UICONTROL relationale]_ oder _[!UICONTROL Ereignisse]_ werden nur grundlegende Datentypen unterstützt (Zeichenfolge, Ganzzahl, Double und Boolesch). Arrays und Objekte sind nicht zulässig.
+>Bei der Auswahl von XDM-Feldern für _[!UICONTROL Standard]_, _[!UICONTROL Relational]_ oder _[!UICONTROL Ereignisse]_ werden nur skalare Datentypen unterstützt. Arrays, Zuordnungen und Objekte sind nicht zulässig. Informationen zu den unterstützten Datentypen und ihren Wertbeschränkungen finden Sie unter [Unterstützte Feldtypen und Beschränkungen](./xdm-field-management.md#field-types-limits).
 
 >[!ENDSHADEBOX]
 
 ## Verwalten von Erlebnisereignissen {#manage-experience-events}
 
-1. Wählen Sie in der linken Navigation **[!UICONTROL Administration]** > **[!UICONTROL Konfigurationen]**.
+1. Wählen Sie im linken Navigationsbereich **[!UICONTROL Administration]** > **[!UICONTROL Konfigurationen]**.
 
-1. Klicken Sie **[!UICONTROL Zwischenbereich auf „XDM]** Konfigurationen“ und anschließend auf die Registerkarte **[!UICONTROL Ereignisse]**, um die Liste der verfügbaren Ereignisse anzuzeigen.
+1. Klicken Sie im Zwischenbereich auf **[!UICONTROL XDM-Konfigurationen]** und anschließend auf die Registerkarte **[!UICONTROL Ereignisse]**, um die Liste der verfügbaren Ereignisse anzuzeigen.
 
-   ![Zugriff auf die ausgewählten Erlebnisereignisse](./assets/configurations-xdm-classes-events.png){width="800" zoomable="yes"}
+   ![Auf die ausgewählten Erlebnisereignisse zugreifen](./assets/configurations-xdm-classes-events.png){width="800" zoomable="yes"}
 
    Die Liste wird gemäß der Spalte _[!UICONTROL Letzte Aktualisierung]_ angezeigt, wobei die zuletzt aktualisierten Ereignisse standardmäßig oben stehen.
 
-   Auf dieser Seite können Sie Ereignisse [Auswählen](#add-an-event) und [Bearbeiten](#edit-an-event) zur Verwendung in Journey auswählen.
+   Auf dieser Seite können Sie [Ereignisse](#add-an-event) und [bearbeiten](#edit-an-event) zur Verwendung in Journey auswählen.
 
    Um auf die Details für ein ausgewähltes Ereignis zuzugreifen, klicken Sie auf den Ereignisnamen.
 
 ### Filtern der Ereignisliste {#filter-the-event-list}
 
-Geben Sie Text in das _[!UICONTROL Suchen]_-Feld ein, um die angezeigten Ereignisse nach einer Übereinstimmung mit dem Ereignisnamen zu filtern.
+Geben Sie Text in das Feld _[!UICONTROL Suchen]_ ein, um die angezeigten Ereignisse nach einer Übereinstimmung mit dem Ereignisnamen zu filtern.
 
-![Filtern Sie die Liste der ausgewählten Ereignisse nach Namen](./assets/configurations-xdm-classes-events-search.png){width="600" zoomable="yes"}
+![Liste der ausgewählten Ereignisse nach Namen filtern](./assets/configurations-xdm-classes-events-search.png){width="600" zoomable="yes"}
 
 ### Ereignis hinzufügen {#add-an-event}
 
-Um ein Erlebnisereignis für den Knoten _Lauschen auf ein Ereignis_ auf einer Journey verfügbar zu machen, wählen Sie das Ereignis und die unterstützten Felder aus.
+Um ein Erlebnisereignis für einen _Ereignisknoten abfragen_ auf einer Journey verfügbar zu machen, wählen Sie das Ereignis und die unterstützten Felder aus.
 
-1. Klicken **[!UICONTROL oben]** auf „Erlebnisereignis auswählen“.
+1. Klicken Sie oben rechts auf **[!UICONTROL Select-Erlebnisereignis]**.
 
    Die Seite mit den Ereignisdetails wird angezeigt. Auf dieser Seite können Sie den Ereignistyp und die Felder auswählen.
 
@@ -105,25 +105,25 @@ Um ein Erlebnisereignis für den Knoten _Lauschen auf ein Ereignis_ auf einer Jo
 
 1. Wählen Sie den Ereignistyp.
 
-   * Klicken Sie **[!UICONTROL Ereignistyp auswählen]**.
+   * Klicken Sie auf **[!UICONTROL Select-Ereignistyp]**.
 
    * Wählen Sie im Dialogfeld den Ereignistyp aus.
 
      Filtern Sie _[!UICONTROL angezeigte Liste mithilfe]_ Felds „Suche“ nach Namen. Mit dem Schieberegler **[!UICONTROL Nur ausgewählte Felder anzeigen]** können Sie die aktuellen Auswahlen überprüfen.
 
-     ![Dialogfeld „Ereignistyp auswählen“](./assets/configurations-xdm-classes-select-event-type-dialog.png){width="450" zoomable="yes"}
+     ![Dialog &quot;Select-Ereignistyp“](./assets/configurations-xdm-classes-select-event-type-dialog.png){width="450" zoomable="yes"}
 
    * Klicken Sie auf **[!UICONTROL Auswählen]**.
 
 1. Wählen Sie ein oder mehrere Felder für den Ereignistyp aus.
 
-   * Klicken Sie **[!UICONTROL Felder auswählen]**.
+   * Klicken Sie auf **[!UICONTROL Select-Felder]**.
 
    * Wählen Sie im Dialogfeld die Felder aus, die Sie als Einschränkungen für übereinstimmende Ereignisse verwenden möchten.
 
      Filtern Sie _[!UICONTROL angezeigte Liste mithilfe]_ Felds „Suche“ nach Namen. Mit dem Schieberegler **[!UICONTROL Nur ausgewählte Felder anzeigen]** können Sie die aktuellen Auswahlen überprüfen.
 
-     ![Dialogfeld „Felder auswählen“](./assets/configurations-xdm-classes-select-fields-dialog.png){width="450" zoomable="yes"}
+     Dialogfeld ![Select-Felder](./assets/configurations-xdm-classes-select-fields-dialog.png){width="450" zoomable="yes"}
 
    * Klicken Sie auf **[!UICONTROL Auswählen]**.
 
@@ -137,19 +137,19 @@ Um die Felder zu ändern, bearbeiten Sie die Ereignisdetails.
 
 1. Klicken Sie auf den Ereignisnamen oder auf das Symbol _Mehr Menü_ ( **…** ) und wählen Sie **[!UICONTROL Bearbeiten]**.
 
-   ![Klicken Sie auf das Menüsymbol Mehr &#x200B;](./assets/configurations-xdm-classes-events-more-menu.png){width="500" zoomable="yes"}
+   ![Auf das Menüsymbol „Mehr“ klicken](./assets/configurations-xdm-classes-events-more-menu.png){width="500" zoomable="yes"}
 
-1. Klicken Sie auf **[!UICONTROL Felder bearbeiten]**, um das Dialogfeld _[!UICONTROL Felder auswählen]_ zu öffnen und weitere Felder hinzuzufügen.
+1. Klicken Sie auf **[!UICONTROL Felder bearbeiten]**, um das Dialogfeld _[!UICONTROL Select-Felder]_ zu öffnen und weitere Felder hinzuzufügen.
 
    Sie können zuvor ausgewählte Felder nicht entfernen, nachdem eine Journey, die dieses Ereignis verwendet, veröffentlicht wurde.
 
-1. Klicken Sie **[!UICONTROL Auswählen]**, um Ihre Auswahl zu speichern.
+1. Klicken Sie auf **[!UICONTROL Select]**, um Ihre Auswahl zu speichern.
 
 ### Ereignis entfernen {#remove-an-event}
 
-Um zu verhindern, dass ein Erlebnisereignis in einem Ereignisknoten _auf ein Ereignis_) auf einer Journey verwendet wird, entfernen Sie das Ereignis . Sie können ein Ereignis nicht entfernen, wenn es von einer Journey im _Geplant_, _Live_ oder _Beendet_ verwendet wird.
+Um zu verhindern, dass ein Erlebnisereignis in einem _Ereignisknoten_ innerhalb eines Journey verwendet wird, entfernen Sie das Ereignis. Sie können ein Ereignis nicht entfernen, wenn es von einer Journey mit dem Status _Geplant_, _Live_ oder _Beendet_ verwendet wird.
 
-1. Klicken Sie auf das _Mehr_-Symbol ( **…** ) neben dem Ereignisnamen und wählen Sie **[!UICONTROL Entfernen]**.
+1. Klicken Sie auf das Symbol _Mehr Menü_ ( **..** ) neben dem Ereignisnamen und wählen Sie **[!UICONTROL Entfernen]**.
 
 1. Klicken Sie im Bestätigungsdialogfeld auf **[!UICONTROL Entfernen]**.
 
@@ -157,9 +157,9 @@ Um zu verhindern, dass ein Erlebnisereignis in einem Ereignisknoten _auf ein Ere
 
 ## Ereignisse und Felder {#events-and-fields}
 
-[!DNL Journey Optimizer B2B Edition] werden bestimmte Aktivitäten auf Personenebene als Erlebnisereignisse [!DNL Experience Platform]. Diese Ereignisse werden in einem Systemdatensatz gespeichert, der das XDM-Erlebnisereignisschema verwendet und Journey-spezifische Feldergruppen enthält. Sie können diese Ereignisse in [!UICONTROL Journey Optimizer B2B Edition] wie jedes andere Erlebnisereignis verwenden.
+Für [!DNL Journey Optimizer B2B Edition] werden bestimmte Aktivitäten auf Personenebene als [!DNL Experience Platform] Erlebnisereignisse erfasst. Diese Ereignisse werden in einem Systemdatensatz gespeichert, der das XDM-Erlebnisereignisschema verwendet und Journey-spezifische Feldergruppen enthält. Sie können diese Ereignisse in [!UICONTROL Journey Optimizer B2B Edition] wie jedes andere Erlebnisereignis verwenden.
 
-Jedes Ereignis zeigt einen definierten Satz von Feldern, die in Journey-Knoten (_eines Ereignisses)_ werden können (Ereignisentscheidung). Um zu bestimmen, welches Ereignis und welche Felder in diesen Journey-Knoten verwendet werden sollen, überprüfen Sie die verfügbaren Ereignistypen und ihre Felder:
+Jedes Ereignis zeigt einen definierten Satz von Feldern, die beim Journey verwendet werden können. _Auf ein Ereignis warten_ Knoten (ereignisbasierte Entscheidungsfindung). Um zu bestimmen, welches Ereignis und welche Felder in diesen Journey-Knoten verwendet werden sollen, überprüfen Sie die verfügbaren Ereignistypen und ihre Felder:
 
 ### E-Mail gesendet {#email-sent}
 
@@ -494,4 +494,4 @@ Ereignistyp: `leadOperation.interestingMoment`
 
 ## Übersichtsvideo
 
->[!VIDEO](https://video.tv.adobe.com/v/3448692/?captions=ger&learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3448637/?learn=on)
