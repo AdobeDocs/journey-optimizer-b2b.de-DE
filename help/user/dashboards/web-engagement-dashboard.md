@@ -34,7 +34,7 @@ topic_v2:
 source-git-commit: 33d5362f38ad8230c124c787ec99f70ce63447c4
 workflow-type: tm+mt
 source-wordcount: '605'
-ht-degree: 10%
+ht-degree: 13%
 ---
 # Web-Interaktions-Dashboard
 
@@ -87,7 +87,7 @@ Diese Tabelle zeigt die 10 am häufigsten angezeigten Web-Seiten an, damit Sie e
 >[!CONTEXTUALHELP]
 >id="ajo-b2b_web_engagement_page_views_by_region"
 >title="Seitenansichten nach Kontoregion"
->abstract="Anzahl der Seitenansichten nach geografischer Region der aktiv verknüpften Konten."
+>abstract="Anzahl der Seitenansichten nach der geografischen Region der aktiv verknüpften Konten."
 
 Diese Visualisierung zeigt die Anzahl der Seitenansichten nach Kontoregion für Ansichten mit einer aktiven Kontoverknüpfung an. Verwenden Sie sie, um die Web-Aktivität über Regionen hinweg zu vergleichen. Bewegen Sie den Mauszeiger über einen Balken im Diagramm, um die folgenden Details anzuzeigen:
 
@@ -101,7 +101,7 @@ Diese Visualisierung zeigt die Anzahl der Seitenansichten nach Kontoregion für 
 >[!CONTEXTUALHELP]
 >id="ajo-b2b_web_engagement_page_views_by_industry"
 >title="Seitenansichten nach Kontobranche"
->abstract="Die Anzahl der Seitenansichten nach der Branchenklassifizierung der aktiv verknüpften Konten."
+>abstract="Anzahl der Seitenansichten nach der Branchenklassifizierung der aktiv verknüpften Konten."
 
 Diese Visualisierung zeigt die Anzahl der Seitenansichten nach Kontoindustrie für Ansichten mit einer aktiven Kontoverknüpfung an. Verwenden Sie sie, um Web-Aktivitäten branchenübergreifend zu vergleichen. Bewegen Sie den Mauszeiger über einen Balken im Diagramm, um die folgenden Details anzuzeigen:
 
